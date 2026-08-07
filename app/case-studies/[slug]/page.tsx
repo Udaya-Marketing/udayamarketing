@@ -1,0 +1,185 @@
+import { notFound } from "next/navigation";
+import Link from "next/link";
+import Image from "next/image";
+import { ArrowRight, CheckCircle2, ChevronRight, ArrowLeft } from "lucide-react";
+import { caseStudies } from "@/data/caseStudies";
+import { projects } from "@/data/projects";
+import CTA from "@/components/CTA";
+
+export async function generateStaticParams() {
+  return caseStudies.map((cs) => ({
+    slug: cs.slug
+  }));
+}
+
+interface CaseStudyDetailPageProps {
+  params: Promise<{
+    slug: string;
+  }>;
+}
+
+export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPageProps) {
+  const { slug } = await params;
+  const study = caseStudies.find((c) => c.slug === slug);
+
+  if (!study) {
+    notFound();
+  }
+
+  const related = projects.filter((p) => p.slug !== slug).slice(0, 2);
+
+  return (
+    <div className="space-y-24 md:space-y-32 pb-0">
+      {/* Back button + Hero */}
+      <section className="max-w-4xl mx-auto px-6 pt-12 md:pt-20 space-y-8">
+        <Link
+          href="/case-studies"
+          className="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-gray-400 hover:text-accent transition-colors"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" />
+          <span>Back to Case Studies</span>
+        </Link>
+
+        <div className="space-y-6">
+          <div className="flex items-center space-x-2 text-xs uppercase tracking-widest font-bold text-accent">
+            <span>{study.clientName}</span>
+            <span className="text-gray-300">•</span>
+            <span className="text-gray-400 font-medium">{study.industry}</span>
+          </div>
+
+          <h1 className="text-3xl md:text-6xl font-bold uppercase tracking-tight leading-none text-primary">
+            {study.title}
+          </h1>
+
+          <div className="flex flex-wrap gap-2 pt-2">
+            {study.services.map((srv) => (
+              <span
+                key={srv}
+                className="text-xs uppercase font-mono tracking-wider font-medium text-gray-500 bg-gray-100 py-1.5 px-3"
+              >
+                {srv}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Hero Image */}
+      <section className="max-w-7xl mx-auto px-6">
+        <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
+          <Image
+            src={study.imageUrl}
+            alt={study.clientName}
+            fill
+            className="object-cover"
+            priority
+            sizes="100vw"
+          />
+        </div>
+      </section>
+
+      {/* Narrative Breakdown */}
+      <section className="max-w-4xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12">
+        {/* Large Results Metrics Left */}
+        <div className="md:col-span-4 space-y-8">
+          <h3 className="text-xs uppercase tracking-widest font-bold text-gray-400">Campaign Outcomes</h3>
+          <div className="space-y-6">
+            {study.results.map((res) => (
+              <div key={res.label} className="border-l-2 border-accent pl-6 py-2 space-y-1">
+                <p className="text-3xl md:text-4xl font-extrabold text-primary tracking-tight font-display">
+                  {res.value}
+                </p>
+                <p className="text-[10px] uppercase font-mono tracking-widest text-gray-400 font-medium">
+                  {res.label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Narrative Details Right */}
+        <div className="md:col-span-8 space-y-12">
+          {/* Challenge */}
+          <div className="space-y-4">
+            <h2 className="text-xl font-bold uppercase tracking-tight text-primary">01 — The Challenge</h2>
+            <p className="text-muted text-base leading-relaxed font-light">{study.challenge}</p>
+          </div>
+
+          {/* Strategy */}
+          <div className="space-y-4">
+            <h2 className="text-xl font-bold uppercase tracking-tight text-primary">02 — The Strategy</h2>
+            <p className="text-muted text-base leading-relaxed font-light">{study.strategy}</p>
+          </div>
+
+          {/* Execution */}
+          <div className="space-y-4">
+            <h2 className="text-xl font-bold uppercase tracking-tight text-primary">03 — Execution & Creative</h2>
+            <p className="text-muted text-base leading-relaxed font-light">{study.execution}</p>
+            <p className="text-muted text-base leading-relaxed font-light italic bg-gray-50 p-4 border-l border-gray-200">
+              {study.creativeApproach}
+            </p>
+          </div>
+
+          {/* Key Learnings */}
+          <div className="space-y-4">
+            <h2 className="text-xl font-bold uppercase tracking-tight text-primary">04 — Key Takeaways</h2>
+            <ul className="space-y-3">
+              {study.keyLearnings.map((learn, idx) => (
+                <li key={idx} className="flex items-start space-x-3 text-sm text-muted">
+                  <CheckCircle2 className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                  <span>{learn}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Related Projects */}
+      <section className="max-w-7xl mx-auto px-6 border-t border-gray-200 pt-20 space-y-12">
+        <div className="flex items-center justify-between">
+          <h3 className="text-lg font-bold uppercase tracking-tight text-primary">Related Case Studies</h3>
+          <Link
+            href="/case-studies"
+            className="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-gray-400 hover:text-accent transition-colors"
+          >
+            <span>See All Case Studies</span>
+            <ChevronRight className="w-4 h-4" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {related.map((project) => (
+            <Link
+              key={project.slug}
+              href={`/case-studies/${project.slug}`}
+              className="group block bg-white border border-gray-150 p-6 md:p-8 hover:border-accent/30 transition-premium flex flex-col justify-between"
+            >
+              <div className="space-y-4">
+                <div className="flex items-center space-x-2 text-[10px] uppercase tracking-widest font-semibold text-accent">
+                  <span>{project.clientName}</span>
+                  <span className="text-gray-300">•</span>
+                  <span>{project.industry}</span>
+                </div>
+                <h4 className="text-xl font-bold uppercase tracking-tight text-primary leading-tight group-hover:text-accent transition-colors">
+                  {project.title}
+                </h4>
+              </div>
+              <div className="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-primary group-hover:text-accent transition-colors pt-6 mt-6 border-t border-gray-50">
+                <span>Explore Project</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* CTA */}
+      <CTA
+        heading="READY TO REPLICATE THESE RESULTS?"
+        subheading="Let's build a customized growth blueprint aligned with your business milestones."
+        buttonText="Get a Campaign Audit"
+      />
+    </div>
+  );
+}

@@ -1,0 +1,78 @@
+import Link from "next/link";
+import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
+
+interface ProjectCardProps {
+  slug: string;
+  clientName: string;
+  industry: string;
+  title: string;
+  services: string[];
+  shortResult: string;
+  imageUrl: string;
+}
+
+export default function ProjectCard({
+  slug,
+  clientName,
+  industry,
+  title,
+  services,
+  shortResult,
+  imageUrl
+}: ProjectCardProps) {
+  return (
+    <Link
+      href={`/work/${slug}`}
+      className="group block bg-cardbg border border-gray-100/60 overflow-hidden transition-premium hover:border-accent/30 flex flex-col"
+    >
+      {/* Zoom-on-hover Image container */}
+      <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border-b border-gray-100/40">
+        <Image
+          src={imageUrl}
+          alt={`${clientName} Project Case Study`}
+          fill
+          className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        />
+        {/* Short result overlay pill */}
+        <div className="absolute top-4 right-4 bg-primary text-white text-xs font-mono py-1.5 px-3 uppercase tracking-wider font-semibold">
+          {shortResult}
+        </div>
+      </div>
+
+      {/* Info container */}
+      <div className="p-6 flex-1 flex flex-col justify-between space-y-6">
+        <div className="space-y-3">
+          <div className="flex items-center space-x-2 text-xs uppercase tracking-widest font-semibold text-accent">
+            <span>{clientName}</span>
+            <span className="text-gray-300">•</span>
+            <span className="text-gray-400 font-medium">{industry}</span>
+          </div>
+          <h3 className="text-xl font-bold uppercase tracking-tight text-primary leading-tight group-hover:text-accent transition-colors duration-300">
+            {title}
+          </h3>
+        </div>
+
+        <div className="flex flex-col space-y-4">
+          {/* List of services */}
+          <div className="flex flex-wrap gap-1.5">
+            {services.slice(0, 2).map((srv) => (
+              <span
+                key={srv}
+                className="text-[10px] uppercase font-mono tracking-wider font-medium text-gray-500 bg-gray-50 py-1 px-2.5"
+              >
+                {srv}
+              </span>
+            ))}
+          </div>
+
+          <div className="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-primary group-hover:text-accent transition-colors pt-2 border-t border-gray-50">
+            <span>View Case Study</span>
+            <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </div>
+        </div>
+      </div>
+    </Link>
+  );
+}
