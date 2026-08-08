@@ -9,18 +9,16 @@ export default function WorkPage() {
   const [activeFilter, setActiveFilter] = useState("All");
 
   const filters = [
-    { name: "All", value: "All" },
-    { name: "Branding", value: "Branding" },
-    { name: "Social Media", value: "Social Media" },
-    { name: "Performance", value: "Performance" },
-    { name: "SEO", value: "SEO" },
-    { name: "Websites", value: "Websites" },
-    { name: "Content", value: "Content" }
+    { name: "All Work", value: "All" },
+    { name: "Digital Marketing", value: "Digital Marketing" },
+    { name: "Software & Platforms", value: "Software" }
   ];
 
   const filteredProjects = activeFilter === "All"
     ? projects
-    : projects.filter((p) => p.category.toLowerCase() === activeFilter.toLowerCase());
+    : activeFilter === "Digital Marketing"
+      ? projects.filter((p) => p.instagram !== undefined)
+      : projects.filter((p) => p.websiteUrl !== undefined);
 
   return (
     <div className="space-y-24 md:space-y-32 pb-0">
@@ -72,6 +70,9 @@ export default function WorkPage() {
                 services={project.services}
                 shortResult={project.shortResult}
                 imageUrl={project.imageUrl}
+                instagram={project.instagram}
+                followers={project.followers}
+                websiteUrl={project.websiteUrl}
               />
             ))}
           </div>
