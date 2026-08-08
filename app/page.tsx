@@ -398,6 +398,48 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 8.5 Service Locations Section */}
+      <section className="max-w-7xl mx-auto px-6 py-4">
+        <div className="bg-gray-50 border border-gray-150 p-8 md:p-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="space-y-3">
+            <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">CHENNAI HUB</span>
+            <h3 className="text-xl font-bold uppercase tracking-tight text-primary">SaaS, IT & Automotive</h3>
+            <p className="text-muted text-xs leading-relaxed font-light">
+              Enterprise SEO, Next.js web applications, mobile app development, and high-performance advertising setups for Chennai tech startups and brands.
+            </p>
+            <div className="pt-2">
+              <Link href="/digital-marketing-agency-chennai" className="text-xs uppercase font-mono tracking-wider font-semibold text-primary hover:text-accent transition-colors">
+                Explore Chennai Services →
+              </Link>
+            </div>
+          </div>
+          <div className="space-y-3 border-t md:border-t-0 md:border-l border-gray-200 pt-8 md:pt-0 md:pl-8">
+            <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">NAMAKKAL HUB</span>
+            <h3 className="text-xl font-bold uppercase tracking-tight text-primary">Logistics & Poultry Feed</h3>
+            <p className="text-muted text-xs leading-relaxed font-light">
+              B2B Google search ads, maps SEO, review campaigns, and custom catalogs built for logistics operators and manufacturers.
+            </p>
+            <div className="pt-2">
+              <Link href="/digital-marketing-agency-namakkal" className="text-xs uppercase font-mono tracking-wider font-semibold text-primary hover:text-accent transition-colors">
+                Explore Namakkal Services →
+              </Link>
+            </div>
+          </div>
+          <div className="space-y-3 border-t md:border-t-0 md:border-l border-gray-200 pt-8 md:pt-0 md:pl-8">
+            <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">KARUR HUB</span>
+            <h3 className="text-xl font-bold uppercase tracking-tight text-primary">Textiles & Manufacturing</h3>
+            <p className="text-muted text-xs leading-relaxed font-light">
+              Export buyer search optimization, Shopify e-commerce setups, catalog ad testing, and global brand visibility systems.
+            </p>
+            <div className="pt-2">
+              <Link href="/digital-marketing-agency-karur" className="text-xs uppercase font-mono tracking-wider font-semibold text-primary hover:text-accent transition-colors">
+                Explore Karur Services →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 9. CTA Section */}
       <CTA />
     </div>
