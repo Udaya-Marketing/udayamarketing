@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/services",
     "/work",
+    "/portfolio",
     "/case-studies",
     "/insights",
     "/careers",

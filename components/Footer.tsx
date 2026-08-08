@@ -8,6 +8,7 @@ export default function Footer() {
     { name: "About", href: "/about" },
     { name: "Services", href: "/services" },
     { name: "Work", href: "/work" },
+    { name: "Portfolio Stats", href: "/portfolio" },
     { name: "Insights", href: "/insights" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/contact" }
