@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/services",
     "/work",
-    "/portfolio",
     "/case-studies",
     "/insights",
     "/careers",
@@ -23,8 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms",
     "/digital-marketing-agency-chennai",
     "/digital-marketing-agency-namakkal",
-    "/digital-marketing-agency-karur",
-    "/digital-marketing-agency-mohanur"
+    "/digital-marketing-agency-karur"
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),

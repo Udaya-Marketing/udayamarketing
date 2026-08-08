@@ -8,7 +8,6 @@ export default function Footer() {
     { name: "About", href: "/about" },
     { name: "Services", href: "/services" },
     { name: "Work", href: "/work" },
-    { name: "Portfolio Stats", href: "/portfolio" },
     { name: "Insights", href: "/insights" },
     { name: "Careers", href: "/careers" },
     { name: "Contact", href: "/contact" }
@@ -31,8 +30,7 @@ export default function Footer() {
   const locationLinks = [
     { name: "Chennai", href: "/digital-marketing-agency-chennai" },
     { name: "Namakkal", href: "/digital-marketing-agency-namakkal" },
-    { name: "Karur", href: "/digital-marketing-agency-karur" },
-    { name: "Mohanur", href: "/digital-marketing-agency-mohanur" }
+    { name: "Karur", href: "/digital-marketing-agency-karur" }
   ];
 
   const socialLinks = [

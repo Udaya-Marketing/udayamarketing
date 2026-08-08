@@ -50,11 +50,39 @@ export const nichesList = [
   { key: "agri-farms", name: "Agri Farms", context: "organic farms, poultry suppliers, and agro industries" }
 ];
 
-export const areasList = [
-  { key: "chennai", name: "Chennai", tagline: "the SaaS, automotive, and IT capital of South India" },
-  { key: "namakkal", name: "Namakkal", tagline: "the logistics and poultry capital" },
-  { key: "karur", name: "Karur", tagline: "the textile exporter and manufacturing hub" },
-  { key: "mohanur", name: "Mohanur", tagline: "the riverfront sugar-mill and agrarian trading town" }
+export interface AreaInfo {
+  key: string;
+  name: string;
+  tagline: string;
+  district?: "Namakkal" | "Karur" | "Chennai";
+}
+
+export const areasList: AreaInfo[] = [
+  { key: "chennai", name: "Chennai", tagline: "the SaaS, automotive, and IT capital of South India", district: "Chennai" },
+  
+  // Namakkal District Places
+  { key: "namakkal", name: "Namakkal", tagline: "the logistics and poultry capital", district: "Namakkal" },
+  { key: "tiruchengode", name: "Tiruchengode", tagline: "famous for borewell rig logistics and handlooms", district: "Namakkal" },
+  { key: "rasipuram", name: "Rasipuram", tagline: "known for silk textiles and education", district: "Namakkal" },
+  { key: "kumarapalayam", name: "Kumarapalayam", tagline: "the textile processing and manufacturing city", district: "Namakkal" },
+  { key: "pallipalayam", name: "Pallipalayam", tagline: "major spinning mills and paper industry center", district: "Namakkal" },
+  { key: "paramathi-velur", name: "Paramathi-Velur", tagline: "agricultural riverfront trading marketplace", district: "Namakkal" },
+  { key: "namagiripettai", name: "Namagiripettai", tagline: "famous for starch factories and sago production", district: "Namakkal" },
+  { key: "senthamangalam", name: "Senthamangalam", tagline: "the agrarian gateway and farming hub", district: "Namakkal" },
+  { key: "vennandur", name: "Vennandur", tagline: "a traditional handloom weaving and sago production hub", district: "Namakkal" },
+  { key: "mohanur", name: "Mohanur", tagline: "cooperative sugar mills and riverbank agriculture", district: "Namakkal" },
+
+  // Karur District Places
+  { key: "karur", name: "Karur", tagline: "the textile exporter and manufacturing hub", district: "Karur" },
+  { key: "kulithalai", name: "Kulithalai", tagline: "the banana cultivation and riverfront farming hub", district: "Karur" },
+  { key: "pallapatti", name: "Pallapatti", tagline: "famous for commercial trading and textile garment units", district: "Karur" },
+  { key: "aravakurichi", name: "Aravakurichi", tagline: "the drumstick farming and agriculture market capital", district: "Karur" },
+  { key: "krishnarayapuram", name: "Krishnarayapuram", tagline: "fertile agricultural lands and local cottage units", district: "Karur" },
+  { key: "pugalur", name: "Pugalur", tagline: "home to major paper boards and sugar factories", district: "Karur" },
+  { key: "puliyur", name: "Puliyur", tagline: "cements manufacturing and local agro industries", district: "Karur" },
+  { key: "nangavaram", name: "Nangavaram", tagline: "traditional wet-land agriculture and paddy cultivation", district: "Karur" },
+  { key: "marudur", name: "Marudur", tagline: "riverbed agrarian production and rural trading center", district: "Karur" },
+  { key: "uppidamangalam", name: "Uppidamangalam", tagline: "famous for weekly cattle markets and dairy farms", district: "Karur" }
 ];
 
 // Helper to assign a deterministic adjective based on the keys to avoid duplicates

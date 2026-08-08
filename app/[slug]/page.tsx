@@ -86,6 +86,9 @@ export default async function LocalSeoLandingPage({ params }: LocalSeoPageProps)
     : `${adjective} ${capitalizedService} for ${capitalizedNiche} in ${capitalizedArea}`;
 
   // Tailored regional industry description hooks
+  const currentAreaInfo = areasList.find((a) => a.key === comb.areaKey);
+  const district = currentAreaInfo?.district;
+
   let economicContextText = "";
   if (comb.areaKey === "chennai") {
     economicContextText = "Chennai is the IT, SaaS, and automotive manufacturing hub of South India. Dominate search listings, scale conversions across digital channels, and launch high-ROI performance advertising targeted to local and international business buyers.";
@@ -93,8 +96,10 @@ export default async function LocalSeoLandingPage({ params }: LocalSeoPageProps)
     economicContextText = "Namakkal stands as the major transport logistics vehicle bodybuilding and poultry feed center in South India. Scaling B2B inquiries here requires strong search visibility and structured lead acquisition maps.";
   } else if (comb.areaKey === "karur") {
     economicContextText = "Karur is recognized as the major handloom fabric and home textiles manufacturing export capital of Tamil Nadu. Connect with global importers, showcase product catalogs online, and scale lead captures.";
-  } else if (comb.areaKey === "mohanur") {
-    economicContextText = "Mohanur is celebrated for its major sugar mills, agrarian trading networks, and riverfront logistics corridors along the Cauvery. Build competitive local search profiles and target regional farming and industrial clients.";
+  } else if (district === "Namakkal") {
+    economicContextText = `Located within the high-growth poultry farming and logistics transport corridor of Namakkal district, ${capitalizedArea} is a key trading hub. Dominate search engine listings, capture localized business inquiries, and scale operations.`;
+  } else if (district === "Karur") {
+    economicContextText = `Positioned inside the prominent textile weaving, manufacturing, and export corridor of Karur district, ${capitalizedArea} benefits from industrial and retail trading. Reach local buyers and corporate accounts with customized digital strategies.`;
   } else {
     economicContextText = `Dominate your local market and scale acquisitions in ${capitalizedArea} using competitive search engine visibility and dynamic advertising funnels.`;
   }
