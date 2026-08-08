@@ -4,7 +4,7 @@ import CTA from "@/components/CTA";
 
 export const metadata = {
   title: "Digital Marketing Agency in Karur | UDAYA MARKETING",
-  description: "UDAYA MARKETING is the top digital marketing company in Karur. Scale your brand online with local SEO, Google Ads, Meta Ads, web design and custom Shopify e-commerce solutions for home textile exporters.",
+  description: "UDAYA MARKETING is the top digital marketing company in Karur. Scale your brand online with local SEO, Google Ads, Meta Ads, web design and custom Food Delivery Platform solutions for home textile exporters.",
   alternates: {
     canonical: "https://udayamarketing.com/digital-marketing-agency-karur"
   },

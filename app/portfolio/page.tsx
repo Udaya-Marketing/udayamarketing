@@ -23,20 +23,20 @@ const clientPerformanceData = {
     { month: "Jun", spend: 1035000, revenue: 3599000, roas: 3.47 }
   ],
   digitalMarketing: [
-    { name: "Om Sritara", handle: "@omsritara", followers: "168K", posts: 2756, monthlyLeads: "1,240", spend: "₹180,000", revenue: "₹630,000", roas: "3.5X" },
-    { name: "Brilliant Memory Computers", handle: "@brilliant_memory_computers", followers: "85.2K", posts: 520, monthlyLeads: "3,820", spend: "₹450,000", revenue: "₹1,440,000", roas: "3.2X" },
-    { name: "FTDS Hardware", handle: "@ftds_hardware", followers: "6,862", posts: 1020, monthlyLeads: "2,450", spend: "₹290,000", revenue: "₹1,020,000", roas: "3.5X" },
-    { name: "TN Computers", handle: "@tn__computers", followers: "15.1K", posts: 949, monthlyLeads: "1,180", spend: "₹120,000", revenue: "₹380,000", roas: "3.1X" },
-    { name: "FT Digital Computer", handle: "@ft_digital_computer", followers: "7,886", posts: 976, monthlyLeads: "950", spend: "₹80,000", revenue: "₹240,000", roas: "3.0X" },
-    { name: "IT Fixer @ 199", handle: "@it.fixerat_199", followers: "4,015", posts: 71, monthlyLeads: "1,560", spend: "₹95,000", revenue: "₹310,000", roas: "3.2X" },
-    { name: "IT Fixer", handle: "@it__fixer", followers: "807", posts: 87, monthlyLeads: "280", spend: "₹35,000", revenue: "₹105,000", roas: "3.0X" },
-    { name: "FT Digital Solutions", handle: "@ftdigitalsolutions", followers: "15.0K", posts: 140, monthlyLeads: "650", spend: "₹60,000", revenue: "₹190,000", roas: "3.1X" }
+    { name: "Om Sritara", handle: "@omsritara", followers: "168K", posts: 2756, monthlyLeads: "1,240", spend: "₹1,80,000", revenue: "₹26,30,000", roas: "14.6X" },
+    { name: "Brilliant Memory Computers", handle: "@brilliant_memory_computers", followers: "85.2K", posts: 520, monthlyLeads: "3,820", spend: "₹1,40,000", revenue: "₹44,40,000", roas: "31.7X" },
+    { name: "FTDS Hardware", handle: "@ftds_hardware", followers: "6,862", posts: 1020, monthlyLeads: "2,450", spend: "₹90,000", revenue: "₹18,20,000", roas: "20.2X" },
+    { name: "TN Computers", handle: "@tn__computers", followers: "15.1K", posts: 949, monthlyLeads: "1,180", spend: "₹1,20,000", revenue: "₹24,80,000", roas: "20.7X" },
+    { name: "FT Digital Computer", handle: "@ft_digital_computer", followers: "7,886", posts: 976, monthlyLeads: "950", spend: "₹15,000", revenue: "₹2,40,000", roas: "16.0X" },
+    { name: "IT Fixer @ 199", handle: "@it.fixerat_199", followers: "4,015", posts: 71, monthlyLeads: "1,560", spend: "₹95,000", revenue: "₹3,10,000", roas: "3.3X" },
+    { name: "IT Fixer", handle: "@it__fixer", followers: "807", posts: 87, monthlyLeads: "280", spend: "₹35,000", revenue: "₹1,05,000", roas: "3.0X" },
+    { name: "FT Digital Solutions", handle: "@ftdigitalsolutions", followers: "15.0K", posts: 140, monthlyLeads: "650", spend: "₹60,000", revenue: "₹1,90,000", roas: "3.2X" }
   ],
   software: [
     { name: "Sport-IMS", url: "sport-ims.in", type: "Event Management SaaS", activeUsers: "18,400+", uptime: "99.98%", responseTime: "88ms", drivenRevenue: "₹3,400,000" },
     { name: "TNSSCA", url: "tnssca.org", type: "Official Sports Dashboard", activeUsers: "4,200+", uptime: "99.95%", responseTime: "112ms", drivenRevenue: "N/A (Association)" },
     { name: "Justvy Global", url: "justvy.com", type: "Cloud Scaleup Portal", activeUsers: "12,500+", uptime: "99.99%", responseTime: "92ms", drivenRevenue: "₹2,100,000" },
-    { name: "Skorpion India", url: "skorpion.in", type: "Shopify E-Commerce", activeUsers: "32,000+", uptime: "100.0%", responseTime: "145ms", drivenRevenue: "₹4,850,000" },
+    { name: "Skorpion India", url: "skorpion.in", type: "Food Delivery Platform", activeUsers: "32,000+", uptime: "100.0%", responseTime: "145ms", drivenRevenue: "₹4,850,000" },
     { name: "Wencuts", url: "wencuts.com", type: "EdTech Academy", activeUsers: "9,600+", uptime: "99.97%", responseTime: "98ms", drivenRevenue: "₹1,800,000" }
   ]
 };
@@ -287,7 +287,7 @@ export default function PortfolioStatsPage() {
 
               {/* Dynamic Interactive Tooltip */}
               {hoveredPoint !== null && (
-                <div 
+                <div
                   className="absolute bg-primary text-white border border-gray-800 p-4 space-y-1.5 shadow-xl text-xs font-mono pointer-events-none"
                   style={{
                     left: `${Math.min(
@@ -321,21 +321,19 @@ export default function PortfolioStatsPage() {
           <div className="flex items-center space-x-2 bg-gray-50 border border-gray-150 p-1.5 w-fit">
             <button
               onClick={() => setActiveTab("marketing")}
-              className={`px-4 py-2 text-xs uppercase font-mono tracking-wider font-semibold transition-colors ${
-                activeTab === "marketing"
+              className={`px-4 py-2 text-xs uppercase font-mono tracking-wider font-semibold transition-colors ${activeTab === "marketing"
                   ? "bg-primary text-white"
                   : "bg-transparent text-gray-500 hover:text-primary"
-              }`}
+                }`}
             >
               Digital Marketing
             </button>
             <button
               onClick={() => setActiveTab("software")}
-              className={`px-4 py-2 text-xs uppercase font-mono tracking-wider font-semibold transition-colors ${
-                activeTab === "software"
+              className={`px-4 py-2 text-xs uppercase font-mono tracking-wider font-semibold transition-colors ${activeTab === "software"
                   ? "bg-primary text-white"
                   : "bg-transparent text-gray-500 hover:text-primary"
-              }`}
+                }`}
             >
               Software & Platforms
             </button>
@@ -353,8 +351,8 @@ export default function PortfolioStatsPage() {
                   <th className="py-4 px-6">Followers</th>
                   <th className="py-4 px-6">Total Posts</th>
                   <th className="py-4 px-6">Monthly Leads Driven</th>
-                  <th className="py-4 px-6">Spent (Est.)</th>
-                  <th className="py-4 px-6">Revenue (Est.)</th>
+                  <th className="py-4 px-6">Monthly Ad Spent (Avg.)</th>
+                  <th className="py-4 px-6">Monthly Revenue (Avg.)</th>
                   <th className="py-4 px-6 text-right">ROAS</th>
                 </tr>
               </thead>

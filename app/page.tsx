@@ -429,7 +429,7 @@ export default function HomePage() {
             <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">KARUR HUB</span>
             <h3 className="text-xl font-bold uppercase tracking-tight text-primary">Textiles & Manufacturing</h3>
             <p className="text-muted text-xs leading-relaxed font-light">
-              Export buyer search optimization, Shopify e-commerce setups, catalog ad testing, and global brand visibility systems.
+              Export buyer search optimization, Food Delivery Platform setups, catalog ad testing, and global brand visibility systems.
             </p>
             <div className="pt-2">
               <Link href="/digital-marketing-agency-karur" className="text-xs uppercase font-mono tracking-wider font-semibold text-primary hover:text-accent transition-colors">
