@@ -126,7 +126,7 @@ export default function PortfolioStatsPage() {
             & Campaign <span className="text-accent">Stats.</span>
           </h1>
           <p className="text-muted text-lg md:text-xl font-light leading-relaxed max-w-3xl pt-2">
-            A transparent ledger of the cumulative ad spend, driven revenue, social audience scale, and system statistics across the Udaya Marketing client ecosystem.
+            A transparent ledger of the monthly ad spend, driven revenue, social audience scale, and system statistics across the Udaya Marketing client ecosystem.
           </p>
         </div>
       </section>
@@ -135,24 +135,24 @@ export default function PortfolioStatsPage() {
       <section className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <div className="bg-white border border-gray-150 p-8 space-y-4">
           <div className="flex items-center justify-between text-muted">
-            <span className="text-xs uppercase font-mono tracking-wider font-semibold">Total Ad Spend</span>
+            <span className="text-xs uppercase font-mono tracking-wider font-semibold">Monthly Ad Spend</span>
             <DollarSign className="w-4 h-4 text-accent" />
           </div>
           <div className="text-3xl font-bold uppercase tracking-tight text-primary">
             {clientPerformanceData.summary.totalSpend}
           </div>
-          <p className="text-[10px] text-gray-400 font-mono">CUMULATIVE MANAGED BUDGETS</p>
+          <p className="text-[10px] text-gray-400 font-mono">MONTHLY MANAGED BUDGETS</p>
         </div>
 
         <div className="bg-white border border-gray-150 p-8 space-y-4">
           <div className="flex items-center justify-between text-muted">
-            <span className="text-xs uppercase font-mono tracking-wider font-semibold">Client Sales Driven</span>
+            <span className="text-xs uppercase font-mono tracking-wider font-semibold">Monthly Sales Driven</span>
             <TrendingUp className="w-4 h-4 text-accent" />
           </div>
           <div className="text-3xl font-bold uppercase tracking-tight text-primary">
             {clientPerformanceData.summary.totalRevenue}
           </div>
-          <p className="text-[10px] text-gray-400 font-mono">TRACKED CAMPAIGN REVENUE</p>
+          <p className="text-[10px] text-gray-400 font-mono">MONTHLY CAMPAIGN REVENUE</p>
         </div>
 
         <div className="bg-white border border-gray-150 p-8 space-y-4">
@@ -168,13 +168,13 @@ export default function PortfolioStatsPage() {
 
         <div className="bg-white border border-gray-150 p-8 space-y-4">
           <div className="flex items-center justify-between text-muted">
-            <span className="text-xs uppercase font-mono tracking-wider font-semibold">Total Leads / Conversions</span>
+            <span className="text-xs uppercase font-mono tracking-wider font-semibold">Monthly Leads / Conversions</span>
             <Users className="w-4 h-4 text-accent" />
           </div>
           <div className="text-3xl font-bold uppercase tracking-tight text-primary">
             {clientPerformanceData.summary.totalLeads}
           </div>
-          <p className="text-[10px] text-gray-400 font-mono">QUALIFIED ACQUISITION LEADS</p>
+          <p className="text-[10px] text-gray-400 font-mono">MONTHLY ACQUISITION LEADS</p>
         </div>
       </section>
 
