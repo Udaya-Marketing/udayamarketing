@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { services } from "@/data/services";
 import { caseStudies } from "@/data/caseStudies";
 import { blogPosts } from "@/data/blogPosts";
-import { generateLocalSEOCombinations } from "@/data/localSeo";
+import { generateLocalSEOCombinations, areasList } from "@/data/localSeo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://udayamarketing.com";
@@ -19,15 +19,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
     "/faq",
     "/privacy",
-    "/terms",
-    "/digital-marketing-agency-chennai",
-    "/digital-marketing-agency-namakkal",
-    "/digital-marketing-agency-karur"
+    "/terms"
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: route === "" ? 1.0 : 0.8
+  }));
+
+  // 1.5 Dynamic Location Portal pages (All 21 areas!)
+  const locationPortalPages = areasList.map((area) => ({
+    url: `${baseUrl}/digital-marketing-agency-${area.key}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.7
   }));
 
   // 2. Service detail pages
@@ -73,6 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticPages,
+    ...locationPortalPages,
     ...servicePages,
     ...caseStudyPages,
     ...workPages,

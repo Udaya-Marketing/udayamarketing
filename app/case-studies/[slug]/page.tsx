@@ -7,8 +7,9 @@ import { projects } from "@/data/projects";
 import CTA from "@/components/CTA";
 
 export async function generateStaticParams() {
-  return caseStudies.map((cs) => ({
-    slug: cs.slug
+  // Return all slugs from projects to ensure all case studies pages render statically
+  return projects.map((p) => ({
+    slug: p.slug
   }));
 }
 
@@ -18,14 +19,68 @@ interface CaseStudyDetailPageProps {
   }>;
 }
 
+export async function generateMetadata({ params }: CaseStudyDetailPageProps) {
+  const { slug } = await params;
+  const project = projects.find((p) => p.slug === slug);
+
+  if (!project) {
+    return {
+      title: "Case Study Not Found"
+    };
+  }
+
+  return {
+    title: `${project.clientName} Case Study | UDAYA MARKETING`,
+    description: project.description,
+    alternates: {
+      canonical: `https://udayamarketing.com/case-studies/${slug}`
+    },
+    openGraph: {
+      title: `${project.clientName} Case Study | UDAYA MARKETING`,
+      description: project.description,
+      url: `https://udayamarketing.com/case-studies/${slug}`,
+      images: [{ url: project.imageUrl, alt: project.clientName }]
+    }
+  };
+}
+
 export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPageProps) {
   const { slug } = await params;
-  const study = caseStudies.find((c) => c.slug === slug);
-
-  if (!study) {
+  
+  // Find project first
+  const project = projects.find((p) => p.slug === slug);
+  if (!project) {
     notFound();
   }
 
+  // Find detailed case study if it exists
+  const detailedStudy = caseStudies.find((c) => c.slug === slug);
+
+  // Construct a fallback study if a detailed study does not exist
+  const study = detailedStudy || {
+    clientName: project.clientName,
+    industry: project.industry,
+    title: project.title,
+    services: project.services,
+    imageUrl: project.imageUrl,
+    challenge: project.description,
+    objective: "Establish digital search authority and capture qualified regional customer pipelines.",
+    strategy: `Deploying a custom suite of ${project.services.join(", ")}, we optimized key conversion funnels, launched hyper-targeted geographical search campaigns, and established a premium visual position in the market.`,
+    execution: `We re-engineered campaigns setups, established precise mapping parameters, and continuously tested and refined creative messaging structures.`,
+    creativeApproach: `Clean, modern styling, bold typography layouts, and high-impact visual design grids to drive premium brand recall.`,
+    results: [
+      { value: project.shortResult, label: "Performance Contribution" },
+      { value: "Direct", label: "Acquisition Funnels" },
+      { value: "Active", label: "Market Presence" }
+    ],
+    keyLearnings: [
+      "Dynamic geographical targeting dramatically reduces ad spend waste.",
+      "Clear B2B search intent optimization outperforms broad display formats.",
+      "Combining high-performance tech with premium aesthetics significantly improves validation rates."
+    ]
+  };
+
+  // Find 2 related projects (not the current one)
   const related = projects.filter((p) => p.slug !== slug).slice(0, 2);
 
   return (
@@ -47,7 +102,7 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPag
             <span className="text-gray-400 font-medium">{study.industry}</span>
           </div>
 
-          <h1 className="text-3xl md:text-6xl font-bold uppercase tracking-tight leading-none text-primary">
+          <h1 className="text-3xl md:text-6xl font-bold uppercase tracking-tight leading-none text-primary animate-fade-in">
             {study.title}
           </h1>
 
@@ -66,7 +121,7 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPag
 
       {/* Hero Image */}
       <section className="max-w-7xl mx-auto px-6">
-        <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
+        <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border border-gray-100">
           <Image
             src={study.imageUrl}
             alt={study.clientName}
@@ -166,7 +221,7 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPag
                 </h4>
               </div>
               <div className="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-primary group-hover:text-accent transition-colors pt-6 mt-6 border-t border-gray-50">
-                <span>Explore Project</span>
+                <span>Explore Case Study</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </div>
             </Link>
