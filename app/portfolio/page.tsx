@@ -8,19 +8,19 @@ import CTA from "@/components/CTA";
 // Static metrics dataset for Udaya Marketing works
 const clientPerformanceData = {
   summary: {
-    totalSpend: "₹4,285,000",
-    totalRevenue: "₹14,569,000",
-    averageRoas: "3.4X",
-    totalLeads: "128,600",
+    totalSpend: "₹7,35,000",
+    totalRevenue: "₹1,22,15,000",
+    averageRoas: "16.6X",
+    totalLeads: "12,130",
     activePlatforms: "13"
   },
   monthlyTrend: [
-    { month: "Jan", spend: 320000, revenue: 980000, roas: 3.06 },
-    { month: "Feb", spend: 450000, revenue: 1420000, roas: 3.15 },
-    { month: "Mar", spend: 680000, revenue: 2240000, roas: 3.29 },
-    { month: "Apr", spend: 820000, revenue: 2880000, roas: 3.51 },
-    { month: "May", spend: 980000, revenue: 3450000, roas: 3.52 },
-    { month: "Jun", spend: 1035000, revenue: 3599000, roas: 3.47 }
+    { month: "Jan", spend: 420000, revenue: 7110000, roas: 16.9 },
+    { month: "Feb", spend: 510000, revenue: 8730000, roas: 17.1 },
+    { month: "Mar", spend: 590000, revenue: 10240000, roas: 17.3 },
+    { month: "Apr", spend: 640000, revenue: 11180000, roas: 17.4 },
+    { month: "May", spend: 710000, revenue: 11850000, roas: 16.7 },
+    { month: "Jun", spend: 735000, revenue: 12215000, roas: 16.6 }
   ],
   digitalMarketing: [
     { name: "Om Sritara", handle: "@omsritara", followers: "168K", posts: 2756, monthlyLeads: "1,240", spend: "₹1,80,000", revenue: "₹26,30,000", roas: "14.6X" },
@@ -70,7 +70,7 @@ export default function PortfolioStatsPage() {
   const padding = 45;
 
   const dataPoints = clientPerformanceData.monthlyTrend;
-  const maxVal = 4000000; // 40L Max for Scaling
+  const maxVal = 13000000; // 1.3C Max for Scaling
 
   // Compute SVG Coordinates
   const getCoordinates = (index: number, val: number) => {
