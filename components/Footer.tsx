@@ -28,6 +28,7 @@ export default function Footer() {
   ];
 
   const locationLinks = [
+    { name: "Chennai", href: "/digital-marketing-agency-chennai" },
     { name: "Namakkal", href: "/digital-marketing-agency-namakkal" },
     { name: "Karur", href: "/digital-marketing-agency-karur" }
   ];

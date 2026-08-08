@@ -87,16 +87,14 @@ export default async function LocalSeoLandingPage({ params }: LocalSeoPageProps)
 
   // Tailored regional industry description hooks
   let economicContextText = "";
-  if (comb.areaKey === "namakkal") {
-    economicContextText = "Namakkal stands as the major transport vehicle and poultry farming center in South India. Scaling operations here requires B2B search visibility and dynamic digital systems to acquire partners nationally.";
+  if (comb.areaKey === "chennai") {
+    economicContextText = "Chennai is the IT, SaaS, and automotive manufacturing hub of South India. Dominate search listings, scale conversions across digital channels, and launch high-ROI performance advertising targeted to local and international business buyers.";
+  } else if (comb.areaKey === "namakkal") {
+    economicContextText = "Namakkal stands as the major transport logistics vehicle bodybuilding and poultry feed center in South India. Scaling B2B inquiries here requires strong search visibility and structured lead acquisition maps.";
   } else if (comb.areaKey === "karur") {
-    economicContextText = "Karur represents the textile and handloom manufacturing export capital of Tamil Nadu. Reaching international corporate buyers and fashion distributors requires custom web catalogs and targeted ad targeting.";
-  } else if (comb.areaKey === "rasipuram") {
-    economicContextText = "Rasipuram is celebrated for silk sarees weaving, agricultural markets, and educational institutions. Transitioning these heritage hubs online requires modern visual pages and local search footprint optimization.";
-  } else if (comb.areaKey === "thiruchengode") {
-    economicContextText = "Thiruchengode is the borewell drilling rig manufacturing and transport logistics capital. Reaching commercial markets across India requires strong web search authority and B2B lead generation setups.";
+    economicContextText = "Karur is recognized as the major handloom fabric and home textiles manufacturing export capital of Tamil Nadu. Connect with global importers, showcase product catalogs online, and scale lead captures.";
   } else {
-    economicContextText = `As a key hub in the district, ${capitalizedArea} relies on growing agricultural trade and local retail showrooms. Building search visibility ensures you dominate local buyer traffic.`;
+    economicContextText = `Dominate your local market and scale acquisitions in ${capitalizedArea} using competitive search engine visibility and dynamic advertising funnels.`;
   }
 
   const localBusinessSchema = {
@@ -274,9 +272,9 @@ export default async function LocalSeoLandingPage({ params }: LocalSeoPageProps)
       {/* Internal linking directory navigation helper */}
       <section className="max-w-7xl mx-auto px-6">
         <div className="bg-gray-50 border border-gray-150 p-8 space-y-4">
-          <h3 className="text-xs uppercase font-mono tracking-widest text-gray-400 font-bold">More locations in Namakkal district</h3>
+          <h3 className="text-xs uppercase font-mono tracking-widest text-gray-400 font-bold">Other Service Locations</h3>
           <div className="flex flex-wrap gap-4 text-xs font-semibold uppercase">
-            {areasList.filter((a) => a.key !== comb.areaKey).slice(0, 4).map((a) => (
+            {areasList.filter((a) => a.key !== comb.areaKey).map((a) => (
               <Link
                 key={a.key}
                 href={`/digital-marketing-agency-${a.key}`}

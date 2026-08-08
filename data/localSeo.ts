@@ -51,14 +51,9 @@ export const nichesList = [
 ];
 
 export const areasList = [
+  { key: "chennai", name: "Chennai", tagline: "the SaaS, automotive, and IT capital of South India" },
   { key: "namakkal", name: "Namakkal", tagline: "the logistics and poultry capital" },
-  { key: "rasipuram", name: "Rasipuram", tagline: "famous for ghee, silk textiles, and education" },
-  { key: "paramathivelur", name: "Paramathivelur", tagline: "the agricultural and riverfront trading town" },
-  { key: "thiruchengode", name: "Thiruchengode", tagline: "celebrated for borewell rig logistics and handlooms" },
-  { key: "kollihills", name: "Kollihills", tagline: "the hill country of medicinal herbs and organic farms" },
-  { key: "senthamangalam", name: "Senthamangalam", tagline: "the agrarian gateway town of Namakkal district" },
-  { key: "erumapatty", name: "Erumapatty", tagline: "a rapidly growing agricultural trading marketplace" },
-  { key: "kumarapalayam", name: "Kumarapalayam", tagline: "the textile processing and manufacturing city" }
+  { key: "karur", name: "Karur", tagline: "the textile exporter and manufacturing hub" }
 ];
 
 // Helper to assign a deterministic adjective based on the keys to avoid duplicates

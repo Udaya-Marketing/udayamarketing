@@ -117,7 +117,7 @@ export default function HomePage() {
             </span>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight leading-[0.95] text-primary">
               Digital Marketing Agency <br />
-              in <span className="text-accent">Namakkal & Karur</span>
+              in <span className="text-accent">Chennai, Namakkal & Karur</span>
             </h1>
           </div>
 
@@ -194,7 +194,7 @@ export default function HomePage() {
           </div>
           <div className="lg:col-span-7 space-y-6 text-muted text-base md:text-lg font-light leading-relaxed">
             <p>
-              In modern marketing, screaming louder doesn't work. To build real traction in competitive districts like Namakkal and Karur, your campaigns must combine strategic market insights with custom-designed visual assets and precise search optimizations.
+              In modern marketing, screaming louder doesn't work. To build real traction in competitive markets like Chennai, Namakkal, and Karur, your campaigns must combine strategic market insights with custom-designed visual assets and precise search optimizations.
             </p>
             <p>
               At Udaya Marketing, we serve as your dedicated growth agency. We bridge the gap between creative visual content and data-driven ad operations, setting up permanent tracking attribution matrices that prove your marketing investments directly capture qualified leads and store transactions.

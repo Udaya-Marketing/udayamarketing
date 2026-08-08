@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/faq",
     "/privacy",
     "/terms",
+    "/digital-marketing-agency-chennai",
     "/digital-marketing-agency-namakkal",
     "/digital-marketing-agency-karur"
   ].map((route) => ({
