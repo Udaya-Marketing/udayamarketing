@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowUpRight, Globe } from "lucide-react";
 import { caseStudies } from "@/data/caseStudies";
 
@@ -35,6 +34,117 @@ interface ProjectCardProps {
   websiteUrl?: string;
 }
 
+interface LogoStyle {
+  bg: string;
+  letters: string;
+  subtext?: string;
+  glowColor?: string;
+  borderColor?: string;
+}
+
+function getLogoStyle(slug: string, name: string): LogoStyle {
+  switch (slug) {
+    case "omsritara":
+      return {
+        bg: "linear-gradient(135deg, #3b0764 0%, #6d28d9 60%, #db2777 100%)",
+        letters: "OS",
+        subtext: "OM SRITARA",
+        glowColor: "rgba(219, 39, 119, 0.35)"
+      };
+    case "brilliantmemorycomputers":
+      return {
+        bg: "linear-gradient(135deg, #090d16 0%, #111827 100%)",
+        letters: "BMC",
+        subtext: "BRILLIANT MEMORY",
+        glowColor: "rgba(6, 182, 212, 0.25)",
+        borderColor: "border-cyan-500/20"
+      };
+    case "ftdshardware":
+      return {
+        bg: "linear-gradient(135deg, #172554 0%, #1d4ed8 100%)",
+        letters: "FTDS",
+        subtext: "HARDWARE",
+        glowColor: "rgba(37, 99, 235, 0.3)"
+      };
+    case "ftdigitalcomputer":
+      return {
+        bg: "linear-gradient(135deg, #030712 0%, #1f2937 100%)",
+        letters: "FTD",
+        subtext: "DIGITAL COMPUTER",
+        glowColor: "rgba(107, 114, 128, 0.25)"
+      };
+    case "tncomputers":
+      return {
+        bg: "linear-gradient(135deg, #022c22 0%, #047857 100%)",
+        letters: "TNC",
+        subtext: "TN COMPUTERS",
+        glowColor: "rgba(5, 150, 105, 0.3)"
+      };
+    case "itfixer":
+      return {
+        bg: "linear-gradient(135deg, #431407 0%, #c2410c 100%)",
+        letters: "ITF",
+        subtext: "IT FIXER",
+        glowColor: "rgba(234, 88, 12, 0.3)"
+      };
+    case "itfixer199":
+      return {
+        bg: "linear-gradient(135deg, #170020 0%, #311042 50%, #581c87 100%)",
+        letters: "ITF @199",
+        subtext: "LAPTOP SERVICES",
+        glowColor: "rgba(168, 85, 247, 0.3)"
+      };
+    case "ftdigitalsolutions":
+      return {
+        bg: "linear-gradient(135deg, #1e1b4b 0%, #3730a3 100%)",
+        letters: "FTDS",
+        subtext: "DIGITAL SOLUTIONS",
+        glowColor: "rgba(79, 70, 229, 0.3)"
+      };
+    case "sport-ims":
+      return {
+        bg: "linear-gradient(135deg, #450a0a 0%, #991b1b 100%)",
+        letters: "S-IMS",
+        subtext: "SPORTS EVENT SAAS",
+        glowColor: "rgba(220, 38, 38, 0.3)"
+      };
+    case "tnssca":
+      return {
+        bg: "linear-gradient(135deg, #042f2e 0%, #0f766e 100%)",
+        letters: "TNSSCA",
+        subtext: "SKATERS ASSOCIATION",
+        glowColor: "rgba(13, 148, 136, 0.3)"
+      };
+    case "justvy-global":
+      return {
+        bg: "linear-gradient(135deg, #18181b 0%, #27272a 100%)",
+        letters: "JVY",
+        subtext: "JUSTVY GLOBAL",
+        glowColor: "rgba(255, 255, 255, 0.12)"
+      };
+    case "skorpion-india":
+      return {
+        bg: "linear-gradient(135deg, #09090b 0%, #1e1b4b 100%)",
+        letters: "SKP",
+        subtext: "SKORPION ACTIVE",
+        glowColor: "rgba(249, 115, 22, 0.15)"
+      };
+    case "wencuts":
+      return {
+        bg: "linear-gradient(135deg, #2d1a03 0%, #090500 100%)",
+        letters: "W/C",
+        subtext: "WENCUTS ACADEMY",
+        glowColor: "rgba(245, 158, 11, 0.25)"
+      };
+    default:
+      return {
+        bg: "linear-gradient(135deg, #1c1c1c 0%, #27272a 100%)",
+        letters: name.substring(0, 3).toUpperCase(),
+        subtext: name.toUpperCase()
+      };
+  }
+}
+
 export default function ProjectCard({
   slug,
   clientName,
@@ -48,6 +158,7 @@ export default function ProjectCard({
   websiteUrl
 }: ProjectCardProps) {
   const hasCaseStudy = caseStudies.some((cs) => cs.slug === slug);
+  const logoStyle = getLogoStyle(slug, clientName);
   
   // Decide destination link
   let href = `/work/${slug}`;
@@ -68,17 +179,31 @@ export default function ProjectCard({
 
   const cardContent = (
     <div className="group block bg-cardbg border border-gray-100/60 overflow-hidden transition-premium hover:border-accent/30 flex flex-col h-full">
-      {/* Zoom-on-hover Image container */}
-      <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border-b border-gray-100/40">
-        <Image
-          src={imageUrl}
-          alt={`${clientName} Project Case Study`}
-          fill
-          className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-        />
+      {/* Dynamic CSS Brand Logo Card */}
+      <div 
+        className="relative aspect-video w-full overflow-hidden border-b border-gray-100/40 flex flex-col items-center justify-center p-8 transition-transform duration-700 ease-out group-hover:scale-[1.01]"
+        style={{ 
+          background: logoStyle.bg,
+          boxShadow: logoStyle.glowColor ? `inset 0 0 50px ${logoStyle.glowColor}` : "none"
+        }}
+      >
+        <div className="text-center space-y-2">
+          {/* Logo Mark */}
+          <div 
+            className="text-4xl md:text-5xl font-black tracking-tight text-white font-display drop-shadow-[0_4px_15px_rgba(0,0,0,0.4)] select-none uppercase"
+          >
+            {logoStyle.letters}
+          </div>
+          {/* Logo Subtext */}
+          {logoStyle.subtext && (
+            <div className="text-[8px] font-mono tracking-[0.3em] text-white/60 font-semibold uppercase">
+              {logoStyle.subtext}
+            </div>
+          )}
+        </div>
+
         {/* Short result overlay pill */}
-        <div className="absolute top-4 right-4 bg-primary text-white text-xs font-mono py-1.5 px-3 uppercase tracking-wider font-semibold">
+        <div className="absolute top-4 right-4 bg-primary text-white text-[10px] font-mono py-1 px-2.5 uppercase tracking-wider font-semibold">
           {shortResult}
         </div>
       </div>
