@@ -53,7 +53,8 @@ export const nichesList = [
 export const areasList = [
   { key: "chennai", name: "Chennai", tagline: "the SaaS, automotive, and IT capital of South India" },
   { key: "namakkal", name: "Namakkal", tagline: "the logistics and poultry capital" },
-  { key: "karur", name: "Karur", tagline: "the textile exporter and manufacturing hub" }
+  { key: "karur", name: "Karur", tagline: "the textile exporter and manufacturing hub" },
+  { key: "mohanur", name: "Mohanur", tagline: "the riverfront sugar-mill and agrarian trading town" }
 ];
 
 // Helper to assign a deterministic adjective based on the keys to avoid duplicates

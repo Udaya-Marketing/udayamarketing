@@ -117,7 +117,7 @@ export default function HomePage() {
             </span>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold uppercase tracking-tight leading-[0.95] text-primary">
               Digital Marketing Agency <br />
-              in <span className="text-accent">Chennai, Namakkal & Karur</span>
+              in <span className="text-accent">Chennai, Namakkal, Karur & Mohanur</span>
             </h1>
           </div>
 
@@ -194,7 +194,7 @@ export default function HomePage() {
           </div>
           <div className="lg:col-span-7 space-y-6 text-muted text-base md:text-lg font-light leading-relaxed">
             <p>
-              In modern marketing, screaming louder doesn't work. To build real traction in competitive markets like Chennai, Namakkal, and Karur, your campaigns must combine strategic market insights with custom-designed visual assets and precise search optimizations.
+              In modern marketing, screaming louder doesn't work. To build real traction in competitive markets like Chennai, Namakkal, Karur, and Mohanur, your campaigns must combine strategic market insights with custom-designed visual assets and precise search optimizations.
             </p>
             <p>
               At Udaya Marketing, we serve as your dedicated growth agency. We bridge the gap between creative visual content and data-driven ad operations, setting up permanent tracking attribution matrices that prove your marketing investments directly capture qualified leads and store transactions.
@@ -400,7 +400,7 @@ export default function HomePage() {
 
       {/* 8.5 Service Locations Section */}
       <section className="max-w-7xl mx-auto px-6 py-4">
-        <div className="bg-gray-50 border border-gray-150 p-8 md:p-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="bg-gray-50 border border-gray-150 p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-3">
             <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">CHENNAI HUB</span>
             <h3 className="text-xl font-bold uppercase tracking-tight text-primary">SaaS, IT & Automotive</h3>
@@ -425,7 +425,7 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <div className="space-y-3 border-t md:border-t-0 md:border-l border-gray-200 pt-8 md:pt-0 md:pl-8">
+          <div className="space-y-3 border-t lg:border-t-0 lg:border-l border-gray-200 pt-8 lg:pt-0 lg:pl-8">
             <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">KARUR HUB</span>
             <h3 className="text-xl font-bold uppercase tracking-tight text-primary">Textiles & Manufacturing</h3>
             <p className="text-muted text-xs leading-relaxed font-light">
@@ -434,6 +434,18 @@ export default function HomePage() {
             <div className="pt-2">
               <Link href="/digital-marketing-agency-karur" className="text-xs uppercase font-mono tracking-wider font-semibold text-primary hover:text-accent transition-colors">
                 Explore Karur Services →
+              </Link>
+            </div>
+          </div>
+          <div className="space-y-3 border-t lg:border-t-0 lg:border-l border-gray-200 pt-8 lg:pt-0 lg:pl-8">
+            <span className="text-[10px] uppercase font-mono tracking-widest text-accent font-extrabold">MOHANUR HUB</span>
+            <h3 className="text-xl font-bold uppercase tracking-tight text-primary">Sugar & Agri-Trade</h3>
+            <p className="text-muted text-xs leading-relaxed font-light">
+              Local search maps setups, Google search ads, catalog marketing, and regional B2B growth funnels for sugar mills and traders.
+            </p>
+            <div className="pt-2">
+              <Link href="/digital-marketing-agency-mohanur" className="text-xs uppercase font-mono tracking-wider font-semibold text-primary hover:text-accent transition-colors">
+                Explore Mohanur Services →
               </Link>
             </div>
           </div>

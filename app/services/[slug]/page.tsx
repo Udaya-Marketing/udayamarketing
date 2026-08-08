@@ -49,20 +49,20 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   }
 
   return {
-    title: `${service.title} Agency in Chennai, Namakkal & Karur | UDAYA MARKETING`,
-    description: `UDAYA MARKETING is a premium ${service.title} agency serving Chennai, Namakkal, and Karur. Explore our custom scope, deliverables, and performance campaigns.`,
+    title: `${service.title} Agency in Chennai, Namakkal, Karur & Mohanur | UDAYA MARKETING`,
+    description: `UDAYA MARKETING is a premium ${service.title} agency serving Chennai, Namakkal, Karur, and Mohanur. Explore our custom scope, deliverables, and performance campaigns.`,
     alternates: {
       canonical: `https://udayamarketing.com/services/${slug}`
     },
     openGraph: {
-      title: `${service.title} Agency in Chennai, Namakkal & Karur | UDAYA MARKETING`,
+      title: `${service.title} Agency in Chennai, Namakkal, Karur & Mohanur | UDAYA MARKETING`,
       description: service.shortDescription,
       url: `https://udayamarketing.com/services/${slug}`,
       images: [{ url: "/logo.png", alt: service.title }]
     },
     twitter: {
       card: "summary_large_image",
-      title: `${service.title} Agency in Chennai, Namakkal & Karur | UDAYA MARKETING`,
+      title: `${service.title} Agency in Chennai, Namakkal, Karur & Mohanur | UDAYA MARKETING`,
       description: service.shortDescription,
       images: ["/logo.png"]
     }
@@ -188,10 +188,10 @@ export default async function IndividualServicePage({ params }: ServicePageProps
           <div className="space-y-1">
             <p className="text-xs uppercase tracking-widest font-bold text-gray-400 font-mono">Service Availability</p>
             <h3 className="text-sm font-bold uppercase text-primary">
-              Looking for {service.title} in Chennai, Namakkal, or Karur?
+              Looking for {service.title} in Chennai, Namakkal, Karur, or Mohanur?
             </h3>
           </div>
-          <div className="flex items-center space-x-4 shrink-0 text-xs font-mono font-semibold uppercase tracking-wider">
+          <div className="flex flex-wrap items-center gap-4 shrink-0 text-xs font-mono font-semibold uppercase tracking-wider">
             <Link href="/digital-marketing-agency-chennai" className="text-accent hover:text-primary transition-colors">
               Chennai Hub →
             </Link>
@@ -202,6 +202,10 @@ export default async function IndividualServicePage({ params }: ServicePageProps
             <span className="text-gray-300">|</span>
             <Link href="/digital-marketing-agency-karur" className="text-accent hover:text-primary transition-colors">
               Karur Hub →
+            </Link>
+            <span className="text-gray-300">|</span>
+            <Link href="/digital-marketing-agency-mohanur" className="text-accent hover:text-primary transition-colors">
+              Mohanur Hub →
             </Link>
           </div>
         </div>
