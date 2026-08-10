@@ -1,6 +1,9 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { trackEvent } from "@/utils/analytics";
 
 export default function Footer() {
   const exploreLinks = [
@@ -106,6 +109,7 @@ export default function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackEvent("social_click", { platform: social.name })}
                   className="p-2.5 rounded-full border border-white/10 hover:border-accent hover:text-accent transition-colors duration-300"
                   aria-label={`Follow us on ${social.name}`}
                 >
@@ -124,6 +128,7 @@ export default function Footer() {
               <li key={link.name}>
                 <Link
                   href={link.href}
+                  onClick={() => trackEvent("footer_click", { type: "explore", label: link.name })}
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
                 >
                   {link.name}
@@ -141,6 +146,7 @@ export default function Footer() {
               <li key={link.name}>
                 <Link
                   href={link.href}
+                  onClick={() => trackEvent("footer_click", { type: "service", label: link.name })}
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
                 >
                   {link.name}
@@ -158,6 +164,7 @@ export default function Footer() {
               <li key={link.name}>
                 <Link
                   href={link.href}
+                  onClick={() => trackEvent("footer_click", { type: "location", label: link.name })}
                   className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
                 >
                   {link.name}

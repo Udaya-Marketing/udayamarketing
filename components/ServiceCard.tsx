@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowUpRight, Compass, Share2, TrendingUp, Search, FileText, Layers, Image as ImageIcon, Laptop, MousePointer, UserPlus, BarChart3, Users, LucideIcon } from "lucide-react";
+import { trackEvent } from "@/utils/analytics";
 
 const iconMap: Record<string, LucideIcon> = {
   Compass,
@@ -36,7 +39,8 @@ export default function ServiceCard({
   return (
     <Link
       href={`/services/${slug}`}
-      className="group block p-8 bg-cardbg border border-gray-100 hover:border-accent/40 transition-premium relative overflow-hidden flex flex-col justify-between min-h-[280px]"
+      onClick={() => trackEvent("navigation_portal_click", { type: "service", label: title })}
+      className="group block p-8 bg-cardbg border border-gray-150 hover:border-accent/40 transition-premium relative overflow-hidden flex flex-col justify-between min-h-[280px]"
     >
       {/* Subtle line background effect */}
       <div className="absolute top-0 right-0 w-24 h-24 bg-accent/2 rounded-full blur-2xl pointer-events-none group-hover:bg-accent/5 transition-colors"></div>

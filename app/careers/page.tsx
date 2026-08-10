@@ -1,8 +1,11 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight, MapPin, Briefcase, Calendar, CheckCircle2 } from "lucide-react";
 import { jobs } from "@/data/jobs";
 import SectionHeading from "@/components/SectionHeading";
 import CTA from "@/components/CTA";
+import { trackEvent } from "@/utils/analytics";
 
 export default function CareersPage() {
   const perks = [
@@ -83,6 +86,7 @@ export default function CareersPage() {
               <div className="lg:col-span-2 text-left lg:text-right">
                 <Link
                   href={`/contact?role=${job.id}`}
+                  onClick={() => trackEvent("job_apply_start", { role: job.title })}
                   className="w-full lg:w-auto inline-flex items-center justify-center space-x-2 py-3 px-6 bg-primary text-white text-xs font-semibold uppercase tracking-wider hover:bg-accent transition-colors duration-250"
                 >
                   <span>Apply Now</span>

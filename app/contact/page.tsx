@@ -1,5 +1,8 @@
+"use client";
+
 import { Mail, Phone, MapPin } from "lucide-react";
 import ContactForm from "@/components/ContactForm";
+import { trackEvent } from "@/utils/analytics";
 
 export default function ContactPage() {
   const contactDetails = [
@@ -113,6 +116,7 @@ export default function ContactPage() {
                       href={detail.href}
                       target={detail.icon === MapPin ? "_blank" : undefined}
                       rel="noopener noreferrer"
+                      onClick={() => trackEvent("contact_direct_click", { method: detail.label })}
                       className="text-sm font-bold uppercase tracking-tight text-primary hover:text-accent transition-colors"
                     >
                       {detail.value}
@@ -135,6 +139,7 @@ export default function ContactPage() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() => trackEvent("social_click", { platform: social.name })}
                     className="p-3 bg-white border border-gray-150 text-gray-500 hover:text-accent hover:border-accent/40 transition-colors"
                     aria-label={`Connect with us on ${social.name}`}
                   >

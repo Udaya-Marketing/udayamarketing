@@ -1,6 +1,9 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { trackEvent } from "@/utils/analytics";
 
 interface ProjectCardProps {
   slug: string;
@@ -24,6 +27,7 @@ export default function ProjectCard({
   return (
     <Link
       href={`/work/${slug}`}
+      onClick={() => trackEvent("view_case_study", { client: clientName })}
       className="group block bg-cardbg border border-gray-100/60 overflow-hidden transition-premium hover:border-accent/30 flex flex-col"
     >
       {/* Zoom-on-hover Image container */}

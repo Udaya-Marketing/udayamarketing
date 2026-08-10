@@ -1,6 +1,9 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
+import { trackEvent } from "@/utils/analytics";
 
 interface CaseStudyCardProps {
   slug: string;
@@ -70,6 +73,7 @@ export default function CaseStudyCard({
 
           <Link
             href={`/case-studies/${slug}`}
+            onClick={() => trackEvent("view_case_study", { client: clientName })}
             className="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-primary group-hover:text-accent transition-colors shrink-0"
           >
             <span>View Full Details</span>

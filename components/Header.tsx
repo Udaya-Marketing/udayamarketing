@@ -66,6 +66,7 @@ export default function Header() {
                 <Link
                   key={link.name}
                   href={link.href}
+                  onClick={() => trackEvent("nav_click", { destination: link.name })}
                   className={`text-sm font-medium transition-colors hover:text-accent ${
                     isActive ? "text-accent" : "text-primary"
                   }`}
@@ -134,6 +135,7 @@ export default function Header() {
                 <Link
                   key={link.name}
                   href={link.href}
+                  onClick={() => trackEvent("nav_click", { destination: link.name })}
                   className={`text-3xl font-bold tracking-tight transition-colors hover:text-accent ${
                     isActive ? "text-accent" : "text-primary"
                   }`}
