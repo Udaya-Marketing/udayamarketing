@@ -3,6 +3,7 @@ import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Script from "next/script";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -58,6 +59,20 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col pt-[88px] bg-offwhite text-primary">
+        {/* Google Analytics GA4 tracking (G-2RL59WZ1ZR) */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-2RL59WZ1ZR"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-2RL59WZ1ZR');
+          `}
+        </Script>
+
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
