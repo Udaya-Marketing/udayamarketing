@@ -1,6 +1,20 @@
+import { Metadata } from "next";
 import { caseStudies } from "@/data/caseStudies";
 import CaseStudyCard from "@/components/CaseStudyCard";
 import CTA from "@/components/CTA";
+
+export const metadata: Metadata = {
+  title: "Client Case Studies | UDAYA MARKETING",
+  description: "Read detailed campaign case studies mapping out business challenges, strategic executions, and empirical outcomes for clients.",
+  alternates: {
+    canonical: "https://udayamarketing.com/case-studies"
+  },
+  openGraph: {
+    title: "Client Case Studies | UDAYA MARKETING",
+    description: "Read detailed campaign case studies mapping out business challenges, strategic executions, and empirical outcomes for clients.",
+    url: "https://udayamarketing.com/case-studies"
+  }
+};
 
 export default function CaseStudiesPage() {
   return (

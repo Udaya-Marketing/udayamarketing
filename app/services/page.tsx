@@ -1,8 +1,22 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import { ArrowRight, Compass, Share2, TrendingUp, Search, FileText, Layers, Image as ImageIcon, Laptop, MousePointer, UserPlus, BarChart3, Users, LucideIcon, Smartphone } from "lucide-react";
 import { services } from "@/data/services";
 import SectionHeading from "@/components/SectionHeading";
 import CTA from "@/components/CTA";
+
+export const metadata: Metadata = {
+  title: "Digital Marketing Services | UDAYA MARKETING",
+  description: "Explore our comprehensive suite of SEO, Paid Search, Social Ads, Web Design, and custom lead generation systems built to scale businesses.",
+  alternates: {
+    canonical: "https://udayamarketing.com/services"
+  },
+  openGraph: {
+    title: "Digital Marketing Services | UDAYA MARKETING",
+    description: "Explore our comprehensive suite of SEO, Paid Search, Social Ads, Web Design, and custom lead generation systems built to scale businesses.",
+    url: "https://udayamarketing.com/services"
+  }
+};
 
 const iconMap: Record<string, LucideIcon> = {
   Compass,

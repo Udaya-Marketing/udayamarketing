@@ -30,14 +30,14 @@ export async function generateMetadata({ params }: WorkDetailPageProps) {
   }
 
   return {
-    title: `${project.clientName} Case Study | UDAYA MARKETING`,
-    description: project.description,
+    title: `${project.clientName} Project Showcase | UDAYA MARKETING`,
+    description: `Explore our custom branding, design, and search campaign work for ${project.clientName} in the ${project.industry} industry.`,
     alternates: {
       canonical: `https://udayamarketing.com/work/${slug}`
     },
     openGraph: {
-      title: `${project.clientName} Case Study | UDAYA MARKETING`,
-      description: project.description,
+      title: `${project.clientName} Project Showcase | UDAYA MARKETING`,
+      description: `Explore our custom branding, design, and search campaign work for ${project.clientName} in the ${project.industry} industry.`,
       url: `https://udayamarketing.com/work/${slug}`,
       images: [{ url: project.imageUrl, alt: project.clientName }]
     }

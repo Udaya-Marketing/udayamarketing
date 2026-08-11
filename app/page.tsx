@@ -1,11 +1,25 @@
 import Link from "next/link";
 import Image from "next/image";
+import { Metadata } from "next";
 import { ArrowRight, ChevronRight, TrendingUp } from "lucide-react";
 import { projects } from "@/data/projects";
 import { testimonials } from "@/data/testimonials";
 import ProjectCard from "@/components/ProjectCard";
 import Testimonial from "@/components/Testimonial";
 import CTA from "@/components/CTA";
+
+export const metadata: Metadata = {
+  title: "UDAYA MARKETING | Digital Marketing & Growth Agency",
+  description: "UDAYA MARKETING is a premium digital agency offering SEO, Google Ads, Meta Ads, web design, and branding campaigns in Chennai, Namakkal, and Karur.",
+  alternates: {
+    canonical: "https://udayamarketing.com"
+  },
+  openGraph: {
+    title: "UDAYA MARKETING | Digital Marketing & Growth Agency",
+    description: "UDAYA MARKETING is a premium digital agency offering SEO, Google Ads, Meta Ads, web design, and branding campaigns in Chennai, Namakkal, and Karur.",
+    url: "https://udayamarketing.com"
+  }
+};
 
 export default function HomePage() {
   const homeProjects = projects.slice(0, 3);

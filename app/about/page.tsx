@@ -1,6 +1,20 @@
 import Link from "next/link";
+import { Metadata } from "next";
 import SectionHeading from "@/components/SectionHeading";
 import CTA from "@/components/CTA";
+
+export const metadata: Metadata = {
+  title: "About UDAYA MARKETING | Purpose-Driven Growth Partner",
+  description: "Learn about UDAYA MARKETING's philosophy, story, and milestones. We combine creative brand styling with high-performance analytics workflows.",
+  alternates: {
+    canonical: "https://udayamarketing.com/about"
+  },
+  openGraph: {
+    title: "About UDAYA MARKETING | Purpose-Driven Growth Partner",
+    description: "Learn about UDAYA MARKETING's philosophy, story, and milestones. We combine creative brand styling with high-performance analytics workflows.",
+    url: "https://udayamarketing.com/about"
+  }
+};
 
 export default function AboutPage() {
   const values = [
