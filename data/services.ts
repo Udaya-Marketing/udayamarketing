@@ -281,5 +281,101 @@ export const services: Service[] = [
     ],
     cta: "Start Your Mobile App",
     iconName: "Smartphone"
+  },
+  {
+    slug: "personal-branding",
+    number: "18",
+    title: "Personal Branding",
+    shortDescription: "Build authority and premium search positioning for founders, executives, and professionals.",
+    description: "Establish yourself as a trusted authority in your industry. We build professional profiles, manage strategic LinkedIn grids, draft articles, and optimize personal search listings.",
+    deliverables: [
+      "LinkedIn Positioning & Content Grids",
+      "Founder Profile Audits",
+      "Personal Website Design",
+      "Thought Leadership Ghostwriting",
+      "PR & Interview Placements"
+    ],
+    cta: "Start Personal Branding",
+    iconName: "UserPlus"
+  },
+  {
+    slug: "crm-development",
+    number: "19",
+    title: "CRM Development",
+    shortDescription: "Implement customer relationship pipelines to capture, qualify, and automate sales.",
+    description: "Connect your marketing channels directly to your sales pipeline. We build custom sales funnels, automate follow-up tasks, integrate booking tools, and structure lead histories.",
+    deliverables: [
+      "Custom Lead Pipeline Setup",
+      "Automated Email & WhatsApp Triggers",
+      "Client Intake Form Integrations",
+      "Sales Team Dashboard Setup",
+      "Analytical Cohort Reports"
+    ],
+    cta: "Talk About CRM Solutions",
+    iconName: "Layers"
+  },
+  {
+    slug: "email-marketing",
+    number: "20",
+    title: "Email Marketing",
+    shortDescription: "Nurture leads, recover abandoned carts, and build customer loyalty loops.",
+    description: "Build a highly profitable communication channel that you own. We design engaging newsletter systems, map out drip sequences, build segment lists, and monitor direct conversions.",
+    deliverables: [
+      "Automated Drip Campaign Setup",
+      "Newsletter Copywriting & Grid Design",
+      "Audience List Segmentation",
+      "Cart Abandonment Recovery Setup",
+      "A/B Headline Performance Testing"
+    ],
+    cta: "Launch Email Campaigns",
+    iconName: "Mail"
+  },
+  {
+    slug: "sms-marketing",
+    number: "21",
+    title: "SMS Marketing",
+    shortDescription: "Reach your local customers instantly with targeted promotion alerts and booking updates.",
+    description: "Deploy hyper-direct alerts that reach customers where they look first. We set up fast SMS gateways, compile clean customer contact files, draft brief high-impact texts, and direct them into your lead sheets.",
+    deliverables: [
+      "Local Campaign Alerts Setup",
+      "High-Conversion SMS Copywriting",
+      "Audience Contact List Sourcing",
+      "Transactional Notification Integrations",
+      "Opt-out & Compliance Setup"
+    ],
+    cta: "Launch SMS Campaigns",
+    iconName: "MessageSquare"
+  },
+  {
+    slug: "facebook-and-instagram-ads",
+    number: "22",
+    title: "Facebook & Instagram Ads",
+    shortDescription: "Harness the full target audience scope of Meta's social network platforms.",
+    description: "Establish a dominant social authority position. We build target buyer personas, design high-CTR image/video creatives, set up tracking pixels, and refine your ROAS metrics.",
+    deliverables: [
+      "Creative Copy & Visual Design Sets",
+      "Pixel & CAPI Server-side Tracking",
+      "Lookalike & Custom Audience Building",
+      "Funnel Optimization & Ad Allocations",
+      "Detailed Conversion Dashboards"
+    ],
+    cta: "Advertise on Meta",
+    iconName: "Share2"
+  },
+  {
+    slug: "whatsapp-marketing",
+    number: "23",
+    title: "WhatsApp Marketing",
+    shortDescription: "Automate customer support notifications and broadcast targeted promotional messages.",
+    description: "Engage your customer community inside their primary messaging application. We build custom conversational automation, configure broad transactional broadcasts, and direct leads straight into sales pipelines.",
+    deliverables: [
+      "WhatsApp Chatbot Automations",
+      "Broadcast Newsletter Campaigns",
+      "Transactional Status Updates",
+      "Custom CTA Button Integrations",
+      "Lead Qualification Scripts"
+    ],
+    cta: "Start WhatsApp Marketing",
+    iconName: "MessageSquare"
   }
 ];

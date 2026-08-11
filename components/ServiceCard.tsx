@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight, Compass, Share2, TrendingUp, Search, FileText, Layers, Image as ImageIcon, Laptop, MousePointer, UserPlus, BarChart3, Users, LucideIcon } from "lucide-react";
+import { ArrowUpRight, Compass, Share2, TrendingUp, Search, FileText, Layers, Image as ImageIcon, Laptop, MousePointer, UserPlus, BarChart3, Users, LucideIcon, Mail, MapPin, Activity, MessageSquare, ShoppingBag, Percent, Smartphone } from "lucide-react";
 import { trackEvent } from "@/utils/analytics";
 
 const iconMap: Record<string, LucideIcon> = {
@@ -16,7 +16,14 @@ const iconMap: Record<string, LucideIcon> = {
   MousePointer,
   UserPlus,
   BarChart3,
-  Users
+  Users,
+  Mail,
+  MapPin,
+  Activity,
+  MessageSquare,
+  ShoppingBag,
+  Percent,
+  Smartphone
 };
 
 interface ServiceCardProps {
