@@ -83,5 +83,28 @@ export const caseStudies: CaseStudy[] = [
       "The first 3 seconds of a product video represent 80% of its performance contribution."
     ],
     imageUrl: "/images/work-ecommerce.jpg"
+  },
+  {
+    slug: "cinigama-studio",
+    clientName: "Cinigama Studio",
+    industry: "Creative Media & Photography",
+    title: "Establishing a premium visual brand identity and local search rankings for a creative media studio.",
+    services: ["Branding", "Local SEO", "Social Media Marketing"],
+    challenge: "Cinigama Studio was producing high-quality videography and photography, but their brand presentation did not reflect their level of artistry. They were competing on price with low-end videographers and struggled to attract premium wedding and corporate event bookings in Namakkal and Karur districts.",
+    objective: "Reposition the studio as a premium media brand, secure top 3 local map search positions, and drive high-value wedding and event booking inquiries within four months.",
+    strategy: "We redesigned their visual brand guidelines—introducing a dark cinematic color palette, high-contrast serif typography, and curated storytelling layout blocks. In parallel, we built a comprehensive local SEO structure targeting regional locations (wedding photography in Namakkal, Tiruchengode, etc.) and optimized their social media grids with high-impact reels.",
+    execution: "We rebuilt their logo and color guidelines, optimized their Google Business Profile with client case studies, structured local citation links, and launched vertical video teasers showcasing behind-the-scenes editing workflows.",
+    creativeApproach: "A palette of rich obsidian black, cream white, and gold accents. Large cinematic imagery, layout blocks emphasizing negative space, and premium serif typography to establish an editorial feel.",
+    results: [
+      { value: "3.5X", label: "Booking Inquiries" },
+      { value: "Top 3", label: "Local Map Rankings" },
+      { value: "+180%", label: "Social Profile Reach" }
+    ],
+    keyLearnings: [
+      "Editorial photography brands convert best when they display single, high-impact hero shots rather than cluttered gallery grids.",
+      "Integrating local geo-tags on social media reels significantly increases regional inquiry conversion.",
+      "Offering upfront transparent pricing tiers for premium packages improves client qualification and saves sales follow-up times."
+    ],
+    imageUrl: "/images/cinigama.png"
   }
 ];

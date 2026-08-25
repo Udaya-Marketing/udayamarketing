@@ -87,5 +87,16 @@ export const projects: Project[] = [
     shortResult: "+115% Store Traffic",
     description: "RR IT Stores wanted to boost walk-ins and local bulk IT purchases. We designed high-converting geo-targeted maps ads and localized search campaigns.",
     imageUrl: "/images/work-tech.jpg"
+  },
+  {
+    slug: "cinigama-studio",
+    clientName: "Cinigama Studio",
+    industry: "Creative Media & Photography",
+    category: "Branding",
+    title: "Establishing a premium visual brand identity and local search rankings for a creative media studio.",
+    services: ["Branding", "Local SEO", "Social Media Marketing"],
+    shortResult: "3.5X Booking Inquiries",
+    description: "Cinigama Studio wanted to establish a premium brand presence in the highly competitive wedding and event media space. We re-engineered their visual brand identity system, optimized local Google search coordinates, and launched highly engaging editorial grids.",
+    imageUrl: "/images/cinigama.png"
   }
 ];

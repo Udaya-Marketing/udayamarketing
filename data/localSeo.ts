@@ -26,7 +26,11 @@ export const servicesList = [
   { key: "youtube-ads", name: "YouTube Ads", desc: "Engage prospects using video story ads and retargeting sequences." },
   { key: "meta-ads", name: "Meta Ads", desc: "Scale business inquiries across Facebook and Instagram networks." },
   { key: "facebook-and-instagram-ads", name: "Facebook and Instagram Ads", desc: "Launch high-CTR lead-gen forms and catalog advertising campaigns." },
-  { key: "whatsapp-marketing", name: "WhatsApp Marketing", desc: "Automate customer support notifications and broadcast newsletters." }
+  { key: "whatsapp-marketing", name: "WhatsApp Marketing", desc: "Automate customer support notifications and broadcast newsletters." },
+  { key: "wedding-videography", name: "Wedding Videography", desc: "Cinematic wedding films that capture the emotion and story of your special day." },
+  { key: "wedding-photography", name: "Wedding Photography", desc: "Aesthetic wedding photos capturing candid emotions and beautiful details." },
+  { key: "event-videography", name: "Event Videography", desc: "High-impact video coverage for corporate events, parties, and milestones." },
+  { key: "event-photography", name: "Event Photography", desc: "Professional coverage capturing key moments at corporate and social events." }
 ];
 
 export const nichesList = [

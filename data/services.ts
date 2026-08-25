@@ -377,5 +377,69 @@ export const services: Service[] = [
     ],
     cta: "Start WhatsApp Marketing",
     iconName: "MessageSquare"
+  },
+  {
+    slug: "wedding-videography",
+    number: "24",
+    title: "Wedding Videography",
+    shortDescription: "Cinematic wedding films that capture the emotion and story of your special day.",
+    description: "Transform your wedding day into a stunning cinematic experience. We combine storytelling, high-definition camera capture, creative sound design, and premium grading to create wedding films you will cherish forever.",
+    deliverables: [
+      "Cinematic Wedding Highlight Film",
+      "Full-Length Ceremony Video",
+      "Teaser Reels & Social Clips",
+      "Professional Sound & Audio Capture",
+      "4K High-Resolution Master Files"
+    ],
+    cta: "Book Wedding Videography",
+    iconName: "Video"
+  },
+  {
+    slug: "wedding-photography",
+    number: "25",
+    title: "Wedding Photography",
+    shortDescription: "Aesthetic wedding photos capturing candid emotions and beautiful details.",
+    description: "Document every precious milestone of your wedding with premium photography. We focus on candid portraits, detailed layouts, and emotional captures, ensuring every frame is a timeless work of art.",
+    deliverables: [
+      "Candid & Portrait Wedding Coverage",
+      "High-Resolution Edited Digital Gallery",
+      "Premium Crafted Wedding Albums",
+      "Pre-Wedding & Engagement Shoot",
+      "Drone & Aerial Photography"
+    ],
+    cta: "Book Wedding Photography",
+    iconName: "Camera"
+  },
+  {
+    slug: "event-videography",
+    number: "26",
+    title: "Event Videography",
+    shortDescription: "High-impact video coverage for corporate events, parties, and milestones.",
+    description: "Professional video production for corporate summits, product launches, family milestones, and social parties. We deliver engaging highlights and high-definition event coverage.",
+    deliverables: [
+      "Event Highlight Reel & Social Promos",
+      "Multi-Camera Keynote Video Capture",
+      "Attendee Interviews & Testimonials",
+      "Fast-Turnaround Event Clips",
+      "Professional On-Site Sound Recording"
+    ],
+    cta: "Book Event Videography",
+    iconName: "Video"
+  },
+  {
+    slug: "event-photography",
+    number: "27",
+    title: "Event Photography",
+    shortDescription: "Professional coverage capturing key moments at corporate and social events.",
+    description: "Document your corporate meetings, launch events, private parties, and public festivals. We provide prompt, polished event images ready for press releases, social media, and internal reviews.",
+    deliverables: [
+      "Corporate Event Photo Coverage",
+      "Same-Day Edit Select Files",
+      "Aesthetic Candid & Group Pictures",
+      "High-Resolution Press-Ready Gallery",
+      "Optimized Media Formatting"
+    ],
+    cta: "Book Event Photography",
+    iconName: "Camera"
   }
 ];

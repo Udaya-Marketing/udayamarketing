@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Metadata } from "next";
-import { ArrowRight, Compass, CheckCircle2, ChevronRight, Share2, TrendingUp, Search, FileText, Layers, Image as ImageIcon, Laptop, MousePointer, UserPlus, BarChart3, Users, LucideIcon, MapPin, Activity, MessageSquare, ShoppingBag, Percent, Smartphone, Mail } from "lucide-react";
+import { ArrowRight, Compass, CheckCircle2, ChevronRight, Share2, TrendingUp, Search, FileText, Layers, Image as ImageIcon, Laptop, MousePointer, UserPlus, BarChart3, Users, LucideIcon, MapPin, Activity, MessageSquare, ShoppingBag, Percent, Smartphone, Mail, Camera, Video } from "lucide-react";
 import { services } from "@/data/services";
 import CTA from "@/components/CTA";
 
@@ -24,7 +24,9 @@ const iconMap: Record<string, LucideIcon> = {
   ShoppingBag,
   Percent,
   Smartphone,
-  Mail
+  Mail,
+  Camera,
+  Video
 };
 
 export async function generateStaticParams() {
