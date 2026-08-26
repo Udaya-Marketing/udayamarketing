@@ -108,5 +108,49 @@ export const blogPosts: BlogPost[] = [
       avatar: "/images/avatar-3.jpg"
     },
     imageUrl: "/images/blog-creative.jpg"
+  },
+  {
+    slug: "grow-wedding-videography-business-online",
+    category: "Business",
+    date: "Aug 26, 2026",
+    readTime: "7 min read",
+    title: "How to Grow a Wedding Videography Business Online: The SEO & Marketing Playbook",
+    excerpt: "A step-by-step strategy guide for wedding videographers to build organic search authority, optimize local maps rankings, capture high-value inquiries, and convert social traffic into bookings.",
+    content: `<p>The wedding videography industry is highly competitive, yet many talented filmmakers struggle to attract bookings because they rely solely on word-of-mouth. To scale a wedding videography business in 2026, you need a systematic online acquisition system that combines local SEO, website conversion tuning, and strategic content syndication.</p>
+
+<h3>1. Master Local SEO & Google Maps</h3>
+<p>Most couples begin their search by looking for local vendors. Ranking in the Local Map Pack is the most cost-effective way to capture this high-intent traffic:</p>
+<ul>
+  <li><strong>Optimize Google Business Profile:</strong> Complete every section. Set your business category to 'Wedding Videographer' or 'Video Production Service'. Keep your physical address and phone details consistent with your website.</li>
+  <li><strong>Gather Local Reviews:</strong> Build a post-wedding automation that requests reviews from couples. Reviews containing descriptive words like 'wedding film,' 'cinematic videography,' and 'professional team' signal strong local relevance to search algorithms.</li>
+  <li><strong>Target Local Keywords:</strong> Build location-specific landing pages for the key districts you serve (e.g., 'Wedding Videography in Namakkal').</li>
+</ul>
+
+<blockquote>"Word-of-mouth gets you recommended, but local search authority gets you discovered by couples who have never heard of you."</blockquote>
+
+<h3>2. Optimize Your Portfolio for Conversion</h3>
+<p>A beautiful portfolio website is useless if it loads slowly or confuses visitors. To convert traffic into qualified inquiries:</p>
+<ul>
+  <li><strong>Highlight a Single Hero Film:</strong> Place your absolute best cinematic wedding teaser above the fold. Choose a film that has high emotional impact in the first 5 seconds to minimize bounce rates.</li>
+  <li><strong>Optimize Loading Speed:</strong> Wedding videos are heavy. Do not host raw videos directly on your server; use optimized embeds (Vimeo or YouTube) and compress all thumbnail images.</li>
+  <li><strong>Implement a Clear CTA:</strong> Avoid passive 'Submit' buttons. Use action-oriented buttons like 'Check Availability for Your Date' or 'Download Brochure & Pricing Guide'.</li>
+</ul>
+
+<h3>3. Sell the Experience, Not the Gear</h3>
+<p>Couples do not hire you for your camera model or lenses—they hire you to capture their life milestones. Differentiate your packages around deliverables and client experience:</p>
+<ol>
+  <li><strong>Transparent Packages:</strong> Present 3 clear options (e.g., Essential Highlight, Full Cinematic Story, Luxury Documentary). Clearly list what is included (hours on-site, number of operators, deliverables).</li>
+  <li><strong>Highlight Teaser Reels:</strong> Deliver a 1-minute social teaser within 7 days of the wedding. Couples are eager to share this on Instagram and WhatsApp, generating immediate organic referral loops.</li>
+</ol>
+
+<h3>4. Run Targeted Geographical Social Ads</h3>
+<p>When you need immediate inquiries, run local paid ad campaigns targeting engaged couples in your target zip codes:</p>
+<p>Design visual vertical ads showing your best cinematic highlights. Set your target filters on Meta Ads to 'Newly Engaged' (within 3 months or 6 months) within a 50km radius. Direct this traffic to a dedicated landing page built around date checks and pricing requests, keeping conversion rates high.</p>`,
+    author: {
+      name: "Udaya Editorial",
+      role: "Strategy Lead",
+      avatar: "/images/avatar-1.jpg"
+    },
+    imageUrl: "/images/blog-brand.jpg"
   }
 ];
