@@ -3,6 +3,7 @@ import { services } from "@/data/services";
 import { caseStudies } from "@/data/caseStudies";
 import { blogPosts } from "@/data/blogPosts";
 import { generateLocalSEOCombinations, areasList } from "@/data/localSeo";
+import { projects } from "@/data/projects";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://udayamarketing.com";
@@ -44,16 +45,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // 3. Case study pages
-  const caseStudyPages = caseStudies.map((study) => ({
-    url: `${baseUrl}/case-studies/${study.slug}`,
+  const caseStudyPages = projects.map((p) => ({
+    url: `${baseUrl}/case-studies/${p.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.6
   }));
 
-  // 4. Work project pages (duplicate paths that mirror case studies)
-  const workPages = caseStudies.map((study) => ({
-    url: `${baseUrl}/work/${study.slug}`,
+  // 4. Work project pages
+  const workPages = projects.map((p) => ({
+    url: `${baseUrl}/work/${p.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.6
