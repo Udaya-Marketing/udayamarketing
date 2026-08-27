@@ -170,7 +170,7 @@ export default function HomePage() {
           <div className="relative z-10 space-y-1 my-6">
             <span className="text-[10px] uppercase font-mono tracking-widest text-gray-400 font-bold block">conversion ROAS</span>
             <div className="flex items-baseline space-x-2">
-              <span className="text-5xl font-extrabold tracking-tight font-display text-primary">3.2X</span>
+              <span className="text-5xl font-extrabold tracking-tight font-display text-primary">3.5X</span>
               <span className="text-xs text-emerald-500 font-semibold flex items-center">
                 <TrendingUp className="w-3.5 h-3.5 mr-0.5" /> +24% vs last mo
               </span>
@@ -370,20 +370,20 @@ export default function HomePage() {
 
           <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-8">
             <div className="space-y-2 border-l border-gray-150 pl-6">
-              <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">10+</p>
-              <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Industries</p>
+              <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">93+</p>
+              <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Clients Served</p>
             </div>
             <div className="space-y-2 border-l border-gray-150 pl-6">
-              <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">50+</p>
-              <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Campaigns</p>
+              <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">112+</p>
+              <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Campaigns Launched</p>
             </div>
             <div className="space-y-2 border-l border-gray-150 pl-6">
               <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">100K+</p>
               <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Leads Generated</p>
             </div>
             <div className="space-y-2 border-l border-gray-150 pl-6">
-              <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">3X+</p>
-              <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Average Growth</p>
+              <p className="text-4xl md:text-5xl font-extrabold tracking-tight text-primary font-display">3.5X</p>
+              <p className="text-xs uppercase font-mono tracking-widest text-gray-400 font-semibold">Average ROI Returned</p>
             </div>
           </div>
         </div>

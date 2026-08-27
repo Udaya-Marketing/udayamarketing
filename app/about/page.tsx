@@ -30,7 +30,7 @@ export default function AboutPage() {
     { year: "2022", title: "The Inception", desc: "UDAYA was founded to bridge the gap between creative visual storytelling and technical marketing analytics." },
     { year: "2023", title: "Scaling Up", desc: "Expanded core marketing services to include full server-side attribution tracking and custom landing page development." },
     { year: "2024", title: "Going Hybrid", desc: "Established operations in Namakkal, Tamil Nadu, shifting to a robust hybrid agency structure with national and local clients." },
-    { year: "2025", title: "50+ Campaigns", desc: "Hit the milestone of delivering 50+ successful campaigns across e-commerce, healthcare, and real-estate sectors." }
+    { year: "2026", title: "112+ Campaigns", desc: "Hit the milestone of delivering over 112 successful campaigns and serving 93+ clients globally with an average ROI of 3.5x returned." }
   ];
 
   return (
