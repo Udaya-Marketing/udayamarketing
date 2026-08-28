@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+
+Sitemap: https://udayamarketing.com/sitemap.xml
+
+# Content-Signals for AI Agents
+Content-Signal: ai-train=no, search=yes, ai-input=no

@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: Udaya Marketing Markdown API
+  description: Markdown content negotiation rendering API for search agents and bots.
+  version: 1.0.0
+servers:
+  - url: https://udayamarketing.com
+paths:
+  /api/markdown:
+    get:
+      summary: Convert page HTML to Markdown
+      description: Returns a Markdown representation of any public page on the site.
+      parameters:
+        - name: path
+          in: query
+          description: The path of the page to render (e.g. /about)
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Markdown rendered output
+          headers:
+            x-markdown-tokens:
+              schema:
+                type: integer
+              description: Estimated token count of the output
+          content:
+            text/markdown:
+              schema:
+                type: string
