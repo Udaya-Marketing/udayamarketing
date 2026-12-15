@@ -1,6 +1,6 @@
 export interface BlogPost {
   slug: string;
-  category: string; // Marketing, SEO, Social Media, Performance, Branding, Technology, Business
+  category: string;
   date: string;
   readTime: string;
   title: string;
@@ -12,6 +12,10 @@ export interface BlogPost {
     avatar: string;
   };
   imageUrl: string;
+  imageAlt?: string;
+  seoTitle?: string;
+  metaDescription?: string;
+  datePublished?: string;
   featured?: boolean;
 }
 
@@ -108,5 +112,83 @@ export const blogPosts: BlogPost[] = [
       avatar: "/images/avatar-3.jpg"
     },
     imageUrl: "/images/blog-creative.jpg"
+  },
+  {
+    slug: "how-to-choose-digital-marketing-agency-in-namakkal",
+    category: "Marketing",
+    date: "Dec 11, 2026",
+    readTime: "3 min read",
+    title: "How to Choose the Right Digital Marketing Agency in Namakkal",
+    excerpt: "Looking for a digital marketing agency in Namakkal? Learn what services, strategy, experience and reporting to review before choosing.",
+    seoTitle: "How to Choose a Digital Marketing Agency in Namakkal",
+    metaDescription: "Looking for a digital marketing agency in Namakkal? Discover what services, strategies and experience to check before choosing the right agency.",
+    datePublished: "2026-12-11",
+    imageUrl: "/images/namakkal-agency-selection.jpg",
+    imageAlt: "Business owners and a marketing team discussing a digital strategy",
+    author: {
+      name: "Udaya Editorial",
+      role: "Strategy Lead",
+      avatar: "/images/avatar-1.jpg"
+    },
+    content: `<p>Having a good product or service is not always enough to attract customers. People increasingly discover businesses through Google, social media and websites. For businesses in Namakkal, digital marketing can help reach potential customers beyond traditional advertising.</p>
+<p>Choosing the right agency matters. Use these five checks before investing.</p>
+
+<h2>1. Start with your business needs</h2>
+<p>Different businesses need different plans. Restaurants may need local visibility and food promotions; retailers may need product campaigns; service businesses may need a credible website and consistent enquiries. Choose activities around your objectives, not another company's strategy.</p>
+
+<h2>2. Check what the services include</h2>
+<p>Ask whether the proposal includes SEO, social media, Google or Meta Ads, website development, content, reporting and ongoing support. Confirm the deliverables, schedule and responsibilities in writing.</p>
+
+<h2>3. Review actual work</h2>
+<p>Look at website projects, campaign examples and creative work. Ask how the agency would approach your audience and measure progress. Be cautious of guaranteed rankings or sales promises; marketing outcomes depend on competition, budget, offer and customer experience.</p>
+
+<h2>4. Ask how strategy and reporting work</h2>
+<p>Understand who the target audience is, which platforms will be used, what happens each month and how often results are reviewed. A transparent agency should explain both its activities and what the results mean for your business.</p>
+
+<h2>5. Choose long-term value</h2>
+<p>The lowest price may not include the support or quality your business needs. Compare the work, communication and accountability in each proposal. A practical strategy should focus on sustainable business outcomes, not temporary online attention.</p>
+
+<h2>Final thoughts</h2>
+<p>Choose a team that takes time to understand your business, customers and growth goals. UDAYA Marketing helps businesses build their online presence through website development, SEO, social media marketing and digital advertising.</p>
+<p><a href="/digital-marketing-agency-namakkal">Explore Digital Marketing Services in Namakkal</a> and see how a strategy can support your business.</p>`,
+  },
+  {
+    slug: "improve-business-visibility-on-google-namakkal",
+    category: "SEO",
+    date: "Dec 11, 2026",
+    readTime: "3 min read",
+    title: "How to Improve Your Business Visibility on Google in Namakkal",
+    excerpt: "Practical local SEO steps for Namakkal businesses, from Google Business Profile updates to website content and reviews.",
+    seoTitle: "Local SEO in Namakkal: Improve Your Google Visibility",
+    metaDescription: "Want more customers to find your business on Google? Discover practical local SEO tips for Namakkal businesses, from Google Business Profile to website optimisation.",
+    datePublished: "2026-12-11",
+    imageUrl: "/images/namakkal-google-visibility.jpg",
+    imageAlt: "Business owner using a laptop to review online business information",
+    author: {
+      name: "Udaya Editorial",
+      role: "SEO Team",
+      avatar: "/images/avatar-1.jpg"
+    },
+    content: `<p>When someone searches Google for a restaurant, shop or service in Namakkal, can they find your business? If your information is difficult to discover, potential customers may choose another option.</p>
+<p>Local SEO helps businesses appear for relevant location-based searches. Start with these five practical actions.</p>
+
+<h2>1. Complete your Google Business Profile</h2>
+<p>Choose an accurate business category, update contact details and opening hours, describe your services clearly and upload genuine business or product photos. Keep the information current so customers know what to expect.</p>
+
+<h2>2. Make your website locally relevant</h2>
+<p>Explain what you offer and where you operate. Use phrases such as “digital marketing services in Namakkal” naturally in page titles, headings and service descriptions when they accurately describe your business. Write for people first and avoid repeating keywords unnecessarily.</p>
+
+<h2>3. Ask for honest customer reviews</h2>
+<p>Invite satisfied customers to share genuine feedback. Respond professionally and address concerns constructively. Do not buy or fabricate reviews; authentic feedback is more useful for long-term trust.</p>
+
+<h2>4. Publish useful information</h2>
+<p>Help people evaluate your business. Restaurants can show menus and dining details; photographers can explain services and display their work; retailers can introduce products and offers. Original, useful content gives visitors a reason to stay and learn more.</p>
+
+<h2>5. Monitor search performance</h2>
+<p>Google Search Console can show which queries bring visitors, along with impressions, clicks and indexing issues. Analytics can help you understand what visitors do after reaching your website. Review these signals regularly and improve pages where customers need clearer information.</p>
+
+<h2>Final thoughts</h2>
+<p>Google visibility is built through accurate business information, a useful website, genuine reviews and ongoing improvement. UDAYA Marketing helps businesses strengthen their online presence through SEO, website development and digital marketing.</p>
+<p><a href="/digital-marketing-agency-namakkal">Explore Digital Marketing Services in Namakkal</a> to learn how these activities can work together.</p>`,
   }
 ];

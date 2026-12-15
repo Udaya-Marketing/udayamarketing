@@ -25,7 +25,7 @@ export default function InsightsPage() {
   const regularPosts = blogPosts.filter((p) => !p.featured);
 
   const filteredPosts = activeCategory === "All"
-    ? blogPosts
+    ? regularPosts
     : blogPosts.filter((p) => p.category.toLowerCase() === activeCategory.toLowerCase());
 
   return (
@@ -55,7 +55,7 @@ export default function InsightsPage() {
               <div className="lg:col-span-6 relative aspect-video w-full overflow-hidden bg-gray-50">
                 <Image
                   src={featuredPost.imageUrl}
-                  alt={featuredPost.title}
+                  alt={featuredPost.imageAlt || featuredPost.title}
                   fill
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-102"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -132,7 +132,7 @@ export default function InsightsPage() {
                   <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
                     <Image
                       src={post.imageUrl}
-                      alt={post.title}
+                      alt={post.imageAlt || post.title}
                       fill
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-104"
                       sizes="(max-width: 768px) 100vw, 33vw"

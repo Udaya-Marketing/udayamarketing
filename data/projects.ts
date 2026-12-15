@@ -42,7 +42,7 @@ export const projects: Project[] = [
     services: ["Performance Marketing", "E-commerce Development", "E-commerce Marketing"],
     shortResult: "3.2X Average ROAS",
     description: "Tamilnadu.shop experienced slow catalog conversion rates. We restructured their Meta Ads targeting setups, refined creative testing, and built custom analytics tracking for multi-touch attribution.",
-    imageUrl: "/images/work-ecommerce.jpg"
+    imageUrl: "/images/tamilnadu-shop-laptop.png"
   },
   {
     slug: "ftds-academy",
@@ -71,11 +71,55 @@ export const projects: Project[] = [
     clientName: "Santhiya Vaathu Kadai",
     industry: "Restaurant & Hospitality",
     category: "Social Media",
-    title: "Driving footfall and booking increases for a specialty local restaurant.",
-    services: ["Social Media Marketing", "Creative Design", "Local SEO"],
+    title: "Driving local restaurant growth and increasing sales through strategic digital marketing.",
+    services: ["Social Media Marketing", "Performance Marketing", "Content Creation"],
     shortResult: "+140% Weekly Diners",
-    description: "Santhiya Vaathu Kadai wanted to highlight their specialty specialty recipes and drive local dine-in guests. We created an aesthetic-focused Instagram and TikTok campaign with travel food creators, increasing online reservations.",
+    description: "Santhiya Vaathu Kadai partnered with UDAYA Marketing to strengthen its local digital presence and attract more customers in Namakkal. We promoted the restaurant's offerings through social media content, promotional creatives and digital campaigns, contributing to increased sales compared to the previous period.",
     imageUrl: "/images/work-hospitality.jpg"
+  },
+  {
+    slug: "cinigama",
+    clientName: "Cinigama",
+    industry: "Wedding Photography & Cinematic Films",
+    category: "Websites",
+    title: "Building a premium wedding brand through digital experiences and strategic marketing.",
+    services: ["Website Development", "SEO", "Digital Marketing"],
+    shortResult: "Brand Growth",
+    description: "We partnered with Cinigama to establish a professional digital presence for its wedding photography and cinematic film services. Website development and comprehensive digital marketing activities strengthened brand positioning, online visibility and connections with couples planning weddings.",
+    imageUrl: "/images/cinigama-wedding.jpg"
+  },
+  {
+    slug: "cafe-munnar",
+    clientName: "Cafe Munnar",
+    industry: "Restaurant & Hospitality",
+    category: "Social Media",
+    title: "Bringing a local cafe closer to more customers through digital experiences and marketing.",
+    services: ["Website Development", "Social Media", "Local Marketing"],
+    shortResult: "Local Growth",
+    description: "We developed the Cafe Munnar website and supported its digital presence through social media, promotional creatives, content marketing and local visibility activities that showcase the cafe's menu, offers and restaurant experience.",
+    imageUrl: "/images/cafe-munnar-logo.jpg"
+  },
+  {
+    slug: "frameji",
+    clientName: "Frameji",
+    industry: "E-commerce & Personalised Photo Frames",
+    category: "Websites",
+    title: "Growing Frameji from attention to 12K followers in just 7 days.",
+    services: ["Social Media Marketing", "Content Strategy", "Creative Production", "Digital Advertising"],
+    shortResult: "12K Followers",
+    description: "Through a focused seven-day content sprint for Frameji, we turned personalised photo frames into high-share stories that reached 5K followers in four posts and grew the community to 12K followers in six posts.",
+    imageUrl: "/images/frameji.jpg"
+  },
+  {
+    slug: "sellam-associates",
+    clientName: "Sellam Associates",
+    industry: "Financial Services & Insurance Guidance",
+    category: "Performance",
+    title: "Turning digital visibility into direct customer enquiries.",
+    services: ["Website Development", "SEO", "Lead Generation"],
+    shortResult: "Enquiry Growth",
+    description: "We built a professional website and ongoing digital marketing presence for Sellam Associates to communicate its insurance guidance and career opportunities clearly while creating accessible customer enquiry channels.",
+    imageUrl: "/images/sellam-associates.png"
   },
   {
     slug: "rr-it-stores",
@@ -86,6 +130,6 @@ export const projects: Project[] = [
     services: ["Social Media Marketing", "Performance Marketing", "Branding"],
     shortResult: "+115% Store Traffic",
     description: "RR IT Stores wanted to boost walk-ins and local bulk IT purchases. We designed high-converting geo-targeted maps ads and localized search campaigns.",
-    imageUrl: "/images/work-tech.jpg"
+    imageUrl: "/images/work-ecommerce.jpg"
   }
 ];

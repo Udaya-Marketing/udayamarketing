@@ -34,7 +34,7 @@ export default function ProjectCard({
       <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border-b border-gray-100/40">
         <Image
           src={imageUrl}
-          alt={`${clientName} Project Case Study`}
+          alt={`${clientName} ${industry} project thumbnail`}
           fill
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
