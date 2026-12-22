@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
+import type { Metadata } from "next";
 import { ArrowLeft, Clock, Calendar, ArrowRight, Share2 } from "lucide-react";
 import { blogPosts } from "@/data/blogPosts";
 import CTA from "@/components/CTA";
@@ -17,6 +18,30 @@ interface ArticlePageProps {
   }>;
 }
 
+export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const post = blogPosts.find((item) => item.slug === slug);
+
+  if (!post) {
+    return { title: "Article Not Found" };
+  }
+
+  return {
+    title: post.seoTitle || `${post.title} | UDAYA Marketing`,
+    description: post.metaDescription || post.excerpt,
+    alternates: {
+      canonical: `https://udayamarketing.com/insights/${post.slug}`
+    },
+    openGraph: {
+      title: post.seoTitle || post.title,
+      description: post.metaDescription || post.excerpt,
+      url: `https://udayamarketing.com/insights/${post.slug}`,
+      images: [{ url: post.imageUrl, alt: post.imageAlt || post.title }],
+      type: "article"
+    }
+  };
+}
+
 export default async function BlogArticlePage({ params }: ArticlePageProps) {
   const { slug } = await params;
   const post = blogPosts.find((p) => p.slug === slug);
@@ -25,11 +50,74 @@ export default async function BlogArticlePage({ params }: ArticlePageProps) {
     notFound();
   }
 
-  // Related articles (excluding current)
-  const related = blogPosts.filter((p) => p.slug !== slug).slice(0, 2);
+  // Related articles: prefer the same category, then fill with recent insights
+  const related = [
+    ...blogPosts.filter((p) => p.slug !== slug && p.category === post.category),
+    ...blogPosts.filter((p) => p.slug !== slug && p.category !== post.category)
+  ].slice(0, 2);
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.excerpt,
+    author: {
+      "@type": "Person",
+      name: post.author.name
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "UDAYA Marketing",
+      url: "https://udayamarketing.com"
+    },
+    mainEntityOfPage: `https://udayamarketing.com/insights/${post.slug}`,
+    image: `https://udayamarketing.com${post.imageUrl}`,
+    datePublished: post.datePublished || new Date(post.date).toISOString().slice(0, 10)
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://udayamarketing.com"
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Insights",
+        item: "https://udayamarketing.com/insights"
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: post.title,
+        item: `https://udayamarketing.com/insights/${post.slug}`
+      }
+    ]
+  };
 
   return (
-    <div className="space-y-24 md:space-y-32 pb-0">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div className="space-y-24 md:space-y-32 pb-0">
+      <nav aria-label="Breadcrumb" className="max-w-3xl mx-auto px-6 pt-8 text-xs text-gray-400 flex items-center gap-2">
+        <Link href="/" className="hover:text-accent">Home</Link>
+        <span>/</span>
+        <Link href="/insights" className="hover:text-accent">Insights</Link>
+        <span>/</span>
+        <span className="text-gray-500">{post.title}</span>
+      </nav>
       {/* Header and Meta */}
       <section className="max-w-3xl mx-auto px-6 pt-12 md:pt-20 space-y-6">
         <Link
@@ -79,7 +167,7 @@ export default async function BlogArticlePage({ params }: ArticlePageProps) {
         <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
           <Image
             src={post.imageUrl}
-            alt={post.title}
+            alt={post.imageAlt || post.title}
             fill
             className="object-cover"
             priority
@@ -133,9 +221,20 @@ export default async function BlogArticlePage({ params }: ArticlePageProps) {
         <div className="lg:col-span-9 max-w-2xl mx-auto lg:mx-0">
           <div
             id="article-body"
-            className="prose prose-gray max-w-none prose-headings:uppercase prose-headings:font-bold prose-headings:tracking-tight prose-a:text-accent hover:prose-a:text-primary prose-blockquote:border-l-accent prose-blockquote:bg-gray-50 prose-blockquote:p-6 prose-blockquote:font-medium prose-blockquote:italic"
+            className="prose prose-gray max-w-none prose-p:font-normal prose-p:text-[18px] prose-p:leading-[1.65] prose-p:mb-4 prose-headings:font-bold prose-headings:tracking-tight prose-a:text-accent hover:prose-a:text-primary prose-blockquote:border-l-accent prose-blockquote:bg-gray-50 prose-blockquote:p-6 prose-blockquote:font-medium prose-blockquote:italic"
             dangerouslySetInnerHTML={{ __html: post.content }}
           ></div>
+          <div className="mt-12 border-y border-gray-200 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6">
+            <p className="text-primary font-bold">Need practical help with this challenge?</p>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/services" className="px-5 py-3 bg-primary text-white text-xs font-semibold uppercase tracking-wider hover:bg-accent transition-colors">
+                Explore Services
+              </Link>
+              <Link href="/contact" className="px-5 py-3 border border-gray-300 text-primary text-xs font-semibold uppercase tracking-wider hover:border-accent hover:text-accent transition-colors">
+                Contact Udaya
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -180,6 +279,7 @@ export default async function BlogArticlePage({ params }: ArticlePageProps) {
 
       {/* CTA */}
       <CTA />
-    </div>
+      </div>
+    </>
   );
 }

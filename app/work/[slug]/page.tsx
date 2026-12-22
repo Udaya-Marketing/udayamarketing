@@ -29,9 +29,17 @@ export async function generateMetadata({ params }: WorkDetailPageProps) {
     };
   }
 
+  const seoTitles: Record<string, string> = {
+    cinigama: "Cinigama Website Development & Digital Marketing | UDAYA Marketing",
+    "cafe-munnar": "Cafe Munnar Digital Marketing & Website Development | UDAYA Marketing",
+    frameji: "Frameji E-commerce Website & Digital Marketing | UDAYA Marketing",
+    "santhiya-vaathu-kadai": "Restaurant Digital Marketing in Namakkal | UDAYA Marketing",
+    "sellam-associates": "Sellam Associates Website Development & Digital Marketing | UDAYA Marketing"
+  };
+
   return {
-    title: `${project.clientName} Project Showcase | UDAYA MARKETING`,
-    description: `Explore our custom branding, design, and search campaign work for ${project.clientName} in the ${project.industry} industry.`,
+    title: seoTitles[slug] || `${project.clientName} Project Showcase | UDAYA MARKETING`,
+    description: project.description,
     alternates: {
       canonical: `https://udayamarketing.com/work/${slug}`
     },
@@ -82,11 +90,65 @@ export default async function WorkDetailPage({ params }: WorkDetailPageProps) {
 
   // Find 2 related projects (not the current one)
   const related = projects.filter((p) => p.slug !== slug).slice(0, 2);
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: study.title,
+    headline: study.title,
+    description: project.description,
+    url: `https://udayamarketing.com/work/${slug}`,
+    image: `https://udayamarketing.com${study.imageUrl}`,
+    creator: {
+      "@type": "Organization",
+      name: "UDAYA Marketing",
+      url: "https://udayamarketing.com"
+    }
+  };
+  const breadcrumbData = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://udayamarketing.com"
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Work",
+        item: "https://udayamarketing.com/work"
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: project.clientName,
+        item: `https://udayamarketing.com/work/${slug}`
+      }
+    ]
+  };
 
   return (
-    <div className="space-y-24 md:space-y-32 pb-0">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbData) }}
+      />
+      <div className="space-y-24 md:space-y-32 pb-0">
       {/* Back button + Hero */}
       <section className="max-w-4xl mx-auto px-6 pt-12 md:pt-20 space-y-8">
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-gray-400">
+          <Link href="/" className="hover:text-accent transition-colors">Home</Link>
+          <ChevronRight className="w-3 h-3" />
+          <Link href="/work" className="hover:text-accent transition-colors">Work</Link>
+          <ChevronRight className="w-3 h-3" />
+          <span className="text-gray-500">{project.clientName}</span>
+        </nav>
         <Link
           href="/work"
           className="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-gray-400 hover:text-accent transition-colors"
@@ -105,6 +167,9 @@ export default async function WorkDetailPage({ params }: WorkDetailPageProps) {
           <h1 className="text-3xl md:text-6xl font-bold uppercase tracking-tight leading-none text-primary animate-fade-in">
             {study.title}
           </h1>
+          <p className="text-muted text-lg leading-relaxed font-light max-w-3xl">
+            {project.description}
+          </p>
 
           <div className="flex flex-wrap gap-2 pt-2">
             {study.services.map((srv) => (
@@ -124,7 +189,7 @@ export default async function WorkDetailPage({ params }: WorkDetailPageProps) {
         <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border border-gray-100">
           <Image
             src={study.imageUrl}
-            alt={study.clientName}
+            alt={`${study.clientName} ${study.industry} case-study visual`}
             fill
             className="object-cover"
             priority
@@ -231,10 +296,11 @@ export default async function WorkDetailPage({ params }: WorkDetailPageProps) {
 
       {/* CTA */}
       <CTA
-        heading="READY TO REPLICATE THESE RESULTS?"
-        subheading="Let's build a customized growth blueprint aligned with your business milestones."
-        buttonText="Get a Campaign Audit"
+        heading="READY TO GROW WITH PURPOSE?"
+        subheading="Every business has a different growth opportunity. At UDAYA Marketing, we combine strategy, creative execution, website development and digital marketing to help brands build a stronger online presence and achieve meaningful business growth."
+        buttonText="Let's Talk"
       />
-    </div>
+      </div>
+    </>
   );
 }

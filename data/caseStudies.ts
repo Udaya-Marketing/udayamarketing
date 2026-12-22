@@ -82,7 +82,7 @@ export const caseStudies: CaseStudy[] = [
       "Server-side tracking reveals up to 30% more accurate purchase data that browser pixels miss.",
       "The first 3 seconds of a product video represent 80% of its performance contribution."
     ],
-    imageUrl: "/images/work-ecommerce.jpg"
+    imageUrl: "/images/tamilnadu-shop-laptop.png"
   },
   {
     slug: "cinigama-studio",
@@ -106,5 +106,121 @@ export const caseStudies: CaseStudy[] = [
       "Offering upfront transparent pricing tiers for premium packages improves client qualification and saves sales follow-up times."
     ],
     imageUrl: "/images/cinigama.png"
+  },
+  {
+    slug: "cinigama",
+    clientName: "Cinigama",
+    industry: "Wedding Photography & Cinematic Films",
+    title: "Building a Premium Wedding Brand Through Digital Experiences and Strategic Marketing.",
+    services: ["Website Development", "Search Engine Optimization", "Social Media Marketing", "Digital Brand Positioning", "Digital Advertising", "Content Creation"],
+    challenge: "Cinigama needed a professional online presence that could communicate its creative quality, showcase its wedding portfolio and establish credibility among potential clients.",
+    objective: "Establish a premium digital experience and a stronger foundation for discovering Cinigama's wedding photography and cinematic film services.",
+    strategy: "We combined website development with digital marketing focused on brand awareness, online visibility and meaningful connections with couples planning their weddings.",
+    execution: "We developed a dedicated website showcasing Cinigama's wedding photography, cinematic films, creative services and wedding stories. Ongoing digital marketing activities support brand awareness, audience engagement and relevant customer discovery.",
+    creativeApproach: "The website and digital presentation use Cinigama's real wedding imagery and cinematic visual language, with clear storytelling that communicates the quality and emotion behind each service.",
+    results: [
+      { value: "Stronger", label: "Digital Brand Presence" },
+      { value: "Professional", label: "Website Experience" },
+      { value: "Expanded", label: "Digital Reach" }
+    ],
+    keyLearnings: [
+      "A premium digital experience communicates the value of creative services.",
+      "A well-structured website creates a strong foundation for digital marketing.",
+      "Consistent online marketing helps build brand recognition and customer trust."
+    ],
+    imageUrl: "/images/cinigama-wedding.jpg"
+  },
+  {
+    slug: "cafe-munnar",
+    clientName: "Cafe Munnar",
+    industry: "Restaurant & Hospitality",
+    title: "Bringing a Local Cafe Closer to More Customers Through Digital Experiences and Marketing.",
+    services: ["Website Development", "SEO", "Social Media Marketing", "Digital Advertising", "Content Creation", "Local Business Visibility"],
+    challenge: "Cafe Munnar needed a digital presence that could communicate its identity, showcase its food and offers and connect with customers searching for dining experiences.",
+    objective: "Present the restaurant professionally online and strengthen local discovery through a consistent digital marketing approach.",
+    strategy: "We combined website development with ongoing digital promotion focused on local visibility, menu and offer presentation, customer engagement and consistent brand communication.",
+    execution: "We designed and developed a website presenting Cafe Munnar's menu, signature dishes, restaurant experience, special offers and contact information. Digital marketing activities include social media presence, promotional creatives and online content.",
+    creativeApproach: "Brand-specific menu photography and the cafe's own visual identity provide a direct, authentic representation of the food and dining experience.",
+    results: [
+      { value: "Enhanced", label: "Online Brand Presence" },
+      { value: "Improved", label: "Local Brand Awareness" },
+      { value: "Stronger", label: "Customer Engagement" }
+    ],
+    keyLearnings: [
+      "Consistent digital promotion helps local restaurants remain visible.",
+      "Website and social media work together to communicate the restaurant experience.",
+      "Strategic promotion of food, offers and experiences helps encourage customer interest."
+    ],
+    imageUrl: "/images/cafe-munnar-logo.jpg"
+  },
+  {
+    slug: "frameji",
+    clientName: "Frameji",
+    industry: "E-commerce & Personalised Photo Frames",
+    title: "From 4 Posts to 5K Followers: Building Frameji to 12K in 7 Days.",
+    services: ["Social Media Marketing", "Content Strategy", "Creative Production", "Digital Advertising", "Community Engagement", "E-commerce Marketing"],
+    challenge: "Frameji needed to stand out quickly in a crowded gifting and home decor market. Its challenge was not simply to showcase personalised photo frames, but to turn emotional, highly shareable memories into a fast-growing social media community and relevant buying attention.",
+    objective: "Create a high-impact seven-day content sprint that could build immediate brand awareness, attract the right audience and convert social attention into measurable follower growth.",
+    strategy: "We treated every post as part of one connected campaign. Instead of publishing isolated product updates, we built a repeatable storytelling system around meaningful moments, personalised products and strong emotional hooks. Clear calls to follow, save and engage helped move viewers from passive interest to active community participation.",
+    execution: "Our team planned six purposeful posts and distributed them across a seven-day campaign. The first four posts focused on strong hooks, relatable memory-led stories and standout product presentation, helping Frameji reach 5K followers in just four posts. Two follow-up posts sustained the momentum with fresh creative angles, community interaction and consistent brand recall, growing the account to 12K followers within the seven-day period.",
+    creativeApproach: "A warm, people-first visual style made each frame feel personal rather than promotional. Consistent typography, emotional captions, close-up product details and direct audience prompts created a recognisable brand experience across the entire campaign.",
+    results: [
+      { value: "5K", label: "Followers in 4 Posts" },
+      { value: "12K", label: "Followers in 6 Posts" },
+      { value: "7 Days", label: "Complete Growth Sprint" }
+    ],
+    keyLearnings: [
+      "Emotion-led product stories make personalised brands easier to remember and share.",
+      "A clear creative strategy can turn a small series of posts into concentrated audience growth.",
+      "Consistent calls to engage, combined with active community management, help sustained attention become real followers.",
+      "The strongest growth comes when content, creative direction and audience interaction work as one campaign."
+    ],
+    imageUrl: "/images/frameji.jpg"
+  },
+  {
+    slug: "santhiya-vaathu-kadai",
+    clientName: "Santhiya Vaathu Kadai",
+    industry: "Restaurant & Hospitality",
+    title: "Driving Local Restaurant Growth Through Strategic Digital Marketing.",
+    services: ["Social Media Marketing", "Digital Advertising", "Content Creation", "Promotional Creatives", "Local Brand Awareness"],
+    challenge: "Santhiya Vaathu Kadai wanted to reach more people in and around Namakkal, improve its local brand presence and encourage customers to explore its restaurant offerings.",
+    objective: "Strengthen local restaurant awareness and customer engagement through consistent digital marketing and promotional communication.",
+    strategy: "We used a local business-oriented strategy centred on engaging content, promotional creatives and digital campaigns that connect the restaurant with relevant nearby audiences.",
+    execution: "We worked on social media content, promotional creatives and online campaigns that communicate the restaurant's food offerings and strengthen recognition in the local market. These activities contributed to improved sales compared with the restaurant's previous performance.",
+    creativeApproach: "The campaign presentation uses consistent restaurant-focused messaging and brand-relevant food and promotional visuals, supporting recognition across social and digital channels.",
+    results: [
+      { value: "Increased", label: "Sales vs Previous Period" },
+      { value: "Improved", label: "Local Brand Awareness" },
+      { value: "Stronger", label: "Customer Engagement" }
+    ],
+    keyLearnings: [
+      "Local restaurants can use digital marketing to reach customers beyond their existing walk-in audience.",
+      "Consistent promotional activities help maintain brand visibility.",
+      "Targeted marketing and engaging content can contribute to improved customer interest and sales."
+    ],
+    imageUrl: "/images/work-hospitality.jpg"
+  },
+  {
+    slug: "sellam-associates",
+    clientName: "Sellam Associates",
+    industry: "Financial Services & Insurance Guidance",
+    title: "Turning Digital Visibility into Direct Customer Enquiries.",
+    services: ["Website Development", "SEO", "Social Media Marketing", "Digital Advertising", "Content Strategy", "Lead Generation"],
+    challenge: "Sellam Associates needed a professional online platform to explain its services, establish credibility and make it easier for potential customers to contact the business directly.",
+    objective: "Build a clear, credible digital presence and increase direct enquiry opportunities through website and marketing channels.",
+    strategy: "We combined a professional website with ongoing digital marketing to improve online visibility, communicate service information clearly and provide accessible enquiry opportunities.",
+    execution: "We developed a dedicated website presenting business information, insurance-related services, customer support details, career opportunities and contact information. Ongoing marketing supports brand awareness and service communication.",
+    creativeApproach: "The site uses a professional, locally relevant visual presentation with clear service categories and prominent contact paths that make it easier for customers to take the next step.",
+    results: [
+      { value: "Increased", label: "Direct Customer Enquiries" },
+      { value: "Improved", label: "Online Brand Visibility" },
+      { value: "Professional", label: "Digital Presence" }
+    ],
+    keyLearnings: [
+      "A professional website helps establish credibility and communicate services effectively.",
+      "Clear service information makes it easier for potential customers to take the next step.",
+      "Digital marketing combined with accessible enquiry channels can support lead generation and business growth."
+    ],
+    imageUrl: "/images/sellam-associates.png"
   }
 ];

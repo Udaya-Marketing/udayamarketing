@@ -1,9 +1,9 @@
 import { MetadataRoute } from "next";
 import { services } from "@/data/services";
 import { caseStudies } from "@/data/caseStudies";
+import { projects } from "@/data/projects";
 import { blogPosts } from "@/data/blogPosts";
 import { generateLocalSEOCombinations, areasList } from "@/data/localSeo";
-import { projects } from "@/data/projects";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://udayamarketing.com";
@@ -53,8 +53,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // 4. Work project pages
-  const workPages = projects.map((p) => ({
-    url: `${baseUrl}/work/${p.slug}`,
+  const workPages = projects.map((project) => ({
+    url: `${baseUrl}/work/${project.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.6
@@ -63,7 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 5. Blog post pages
   const blogPages = blogPosts.map((post) => ({
     url: `${baseUrl}/insights/${post.slug}`,
-    lastModified: new Date(),
+    lastModified: new Date(post.datePublished || post.date),
     changeFrequency: "weekly" as const,
     priority: 0.6
   }));
@@ -77,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5
   }));
 
-  return [
+  const entries = [
     ...staticPages,
     ...locationPortalPages,
     ...servicePages,
@@ -86,4 +86,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogPages,
     ...localSEOPages
   ];
+
+  return entries.filter(
+    (entry, index, allEntries) =>
+      allEntries.findIndex((item) => item.url === entry.url) === index
+  );
 }
