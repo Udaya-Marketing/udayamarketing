@@ -108,7 +108,7 @@ export const projects: Project[] = [
     services: ["Social Media Marketing", "Content Strategy", "Creative Production", "Digital Advertising"],
     shortResult: "12K Followers",
     description: "Through a focused seven-day content sprint for Frameji, we turned personalised photo frames into high-share stories that reached 5K followers in four posts and grew the community to 12K followers in six posts.",
-    imageUrl: "/images/frameji.jpg"
+    imageUrl: "/images/frameji-banner.png"
   },
   {
     slug: "sellam-associates",

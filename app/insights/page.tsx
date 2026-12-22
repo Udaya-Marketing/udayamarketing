@@ -129,12 +129,12 @@ export default function InsightsPage() {
               >
                 <div className="space-y-6">
                   {/* Article Card Image */}
-                  <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
+                  <div className={`relative aspect-video w-full overflow-hidden ${post.imageUrl.includes("frameji-banner") ? "bg-[#0f1419]" : "bg-gray-50"}`}>
                     <Image
                       src={post.imageUrl}
                       alt={post.imageAlt || post.title}
                       fill
-                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-104"
+                      className={`${post.imageUrl.includes("frameji-banner") ? "object-contain" : "object-cover"} transition-transform duration-700 ease-out group-hover:scale-104`}
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />
                   </div>

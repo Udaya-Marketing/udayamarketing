@@ -164,16 +164,30 @@ export default async function BlogArticlePage({ params }: ArticlePageProps) {
 
       {/* Featured image */}
       <section className="max-w-5xl mx-auto px-6">
-        <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
-          <Image
-            src={post.imageUrl}
-            alt={post.imageAlt || post.title}
-            fill
-            className="object-cover"
-            priority
-            sizes="100vw"
-          />
-        </div>
+        {post.imageUrl.includes("frameji-banner") ? (
+          <div className="w-full overflow-hidden bg-[#0f1419]">
+            <Image
+              src={post.imageUrl}
+              alt={post.imageAlt || post.title}
+              width={1420}
+              height={494}
+              className="w-full h-auto object-contain"
+              priority
+              sizes="100vw"
+            />
+          </div>
+        ) : (
+          <div className="relative aspect-video w-full overflow-hidden bg-gray-50">
+            <Image
+              src={post.imageUrl}
+              alt={post.imageAlt || post.title}
+              fill
+              className="object-cover"
+              priority
+              sizes="100vw"
+            />
+          </div>
+        )}
       </section>
 
       {/* Core Article Content (Typographic focus) */}

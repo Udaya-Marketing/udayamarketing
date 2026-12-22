@@ -31,12 +31,12 @@ export default function ProjectCard({
       className="group block bg-cardbg border border-gray-100/60 overflow-hidden transition-premium hover:border-accent/30 flex flex-col"
     >
       {/* Zoom-on-hover Image container */}
-      <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border-b border-gray-100/40">
+      <div className={`relative aspect-video w-full overflow-hidden border-b border-gray-100/40 ${imageUrl.includes("frameji-banner") ? "bg-[#0f1419]" : "bg-gray-50"}`}>
         <Image
           src={imageUrl}
           alt={`${clientName} ${industry} project thumbnail`}
           fill
-          className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          className={`${imageUrl.includes("frameji-banner") ? "object-contain" : "object-cover"} transition-transform duration-700 ease-out group-hover:scale-105`}
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
         {/* Short result overlay pill */}

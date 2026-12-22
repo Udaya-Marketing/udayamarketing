@@ -121,16 +121,30 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyDetailPag
 
       {/* Hero Image */}
       <section className="max-w-7xl mx-auto px-6">
-        <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border border-gray-100">
-          <Image
-            src={study.imageUrl}
-            alt={study.clientName}
-            fill
-            className="object-cover"
-            priority
-            sizes="100vw"
-          />
-        </div>
+        {study.imageUrl.includes("frameji-banner") ? (
+          <div className="w-full overflow-hidden bg-[#0f1419] border border-gray-100">
+            <Image
+              src={study.imageUrl}
+              alt={study.clientName}
+              width={1420}
+              height={494}
+              className="w-full h-auto object-contain"
+              priority
+              sizes="100vw"
+            />
+          </div>
+        ) : (
+          <div className="relative aspect-video w-full overflow-hidden bg-gray-50 border border-gray-100">
+            <Image
+              src={study.imageUrl}
+              alt={study.clientName}
+              fill
+              className="object-cover"
+              priority
+              sizes="100vw"
+            />
+          </div>
+        )}
       </section>
 
       {/* Narrative Breakdown */}

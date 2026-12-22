@@ -175,7 +175,7 @@ export const caseStudies: CaseStudy[] = [
       "Consistent calls to engage, combined with active community management, help sustained attention become real followers.",
       "The strongest growth comes when content, creative direction and audience interaction work as one campaign."
     ],
-    imageUrl: "/images/frameji.jpg"
+    imageUrl: "/images/frameji-banner.png"
   },
   {
     slug: "santhiya-vaathu-kadai",
